@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "OptikTools"
 dynamic = ["version"]
-description = "A package for refractive index values."
+description = "Gaussian beam propagation and polarization through optical components."
 license = {file = "LICENSE"}
 readme = "README.rst"
 requires-python = ">=3.10"
@@ -58,3 +58,9 @@ documentation = [
 dev = [
     "flake8 ==7.1.1",
 ]
+
+[project.urls]
+Repository = "https://github.com/MartinPdeS/OptikTools"
+
+[dependency-groups]
+readme = ["martinpdes-maintenance @ git+https://github.com/MartinPdeS/MartinPdeS-maintenance.git@1f47c0ca92f8d6fd7440190aa16c7bea662cd26d"]

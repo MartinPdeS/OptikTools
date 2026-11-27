@@ -1,0 +1,9 @@
+introduction: |-
+  Propagate an elliptical Gaussian beam through optical elements and track its radius
+  and polarization. Define the starting beam using wavelength, numerical aperture along
+  each axis, optical power, and polarization.
+pypi: false
+quickstart:
+  title: Propagate a Gaussian beam
+  source: docs/examples/basic_gaussian_beam.py
+conda: false
