@@ -34,3 +34,4 @@ docs/source/gallery/
 !/readme.yml
 
 !/Makefile
+/docs/source/generated/

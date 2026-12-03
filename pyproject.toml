@@ -42,13 +42,7 @@ local_scheme = "no-local-version"
 testing = ["martinpdes-maintenance[testing]==0.2.4"]
 
 
-documentation = [
-    "numpydoc ==1.6.0",
-    "sphinx >=5.1.1",
-    "sphinx-gallery ==0.15.0",
-    "sphinx-rtd-theme ==2.0.0",
-    "pydata-sphinx-theme ==0.14.1",
-]
+documentation = ["MartinPdeS-docs==0.6.1"]
 
 dev = [
     "flake8 ==7.1.1",
@@ -58,4 +52,4 @@ dev = [
 Repository = "https://github.com/MartinPdeS/OptikTools"
 
 [dependency-groups]
-readme = ["martinpdes-maintenance @ git+https://github.com/MartinPdeS/MartinPdeS-maintenance.git@1f47c0ca92f8d6fd7440190aa16c7bea662cd26d"]
+readme = ["martinpdes-maintenance==0.2.4"]
