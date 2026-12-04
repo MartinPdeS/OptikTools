@@ -39,10 +39,10 @@ version_scheme = "only-version"
 local_scheme = "no-local-version"
 
 [project.optional-dependencies]
-testing = ["martinpdes-maintenance[testing]==0.2.4"]
+testing = ["martinpdes-maintenance[testing]"]
 
 
-documentation = ["MartinPdeS-docs==0.6.1"]
+documentation = ["MartinPdeS-docs"]
 
 dev = [
     "flake8 ==7.1.1",
@@ -52,4 +52,4 @@ dev = [
 Repository = "https://github.com/MartinPdeS/OptikTools"
 
 [dependency-groups]
-readme = ["martinpdes-maintenance==0.2.4"]
+readme = ["martinpdes-maintenance"]
