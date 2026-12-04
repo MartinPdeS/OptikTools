@@ -2,13 +2,14 @@
 
 [Full report](https://htmlpreview.github.io/?https://github.com/MartinPdeS/OptikTools/blob/python-coverage-comment-action-data/htmlcov/index.html)
 
-| Name                       |    Stmts |     Miss |   Branch |   BrPart |   Cover |   Missing |
-|--------------------------- | -------: | -------: | -------: | -------: | ------: | --------: |
-| OptikTools/beam.py         |      110 |       56 |        8 |        0 |     46% |122, 186-200, 228-312 |
-| OptikTools/components.py   |      136 |       66 |       12 |        1 |     48% |72, 120, 127, 146, 174, 205-232, 239, 272-293, 296, 309, 312, 324, 327, 343-344, 347, 376-411, 414, 423, 426-432, 435 |
-| OptikTools/polarization.py |      159 |       18 |        8 |        3 |     86% |118, 162-164, 173-184, 226-230, 250, 335 |
-| OptikTools/utils.py        |        2 |        0 |        0 |        0 |    100% |           |
-|                  **TOTAL** |  **407** |  **140** |   **28** |    **4** | **62%** |           |
+| Name                       |    Stmts |     Miss |   Branch |   BrPart |      Cover |   Missing |
+|--------------------------- | -------: | -------: | -------: | -------: | ---------: | --------: |
+| OptikTools/beam.py         |      104 |       52 |        8 |        0 |     46.43% |147, 239-266, 295-385 |
+| OptikTools/components.py   |      127 |       66 |       12 |        1 |     44.60% |72, 120, 127, 146, 174, 205-232, 239, 272-293, 296, 309, 312, 324, 327, 343-344, 347, 376-411, 414, 423, 426-432, 435 |
+| OptikTools/polarization.py |      156 |       18 |        8 |        3 |     85.98% |132, 181-183, 194-205, 249-253, 277, 388 |
+| **TOTAL**                  |  **389** |  **136** |   **28** |    **4** | **61.63%** |           |
+
+1 file skipped due to complete coverage.
 
 
 ## Setup coverage badge
