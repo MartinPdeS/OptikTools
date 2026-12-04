@@ -1,20 +1,28 @@
-name: Deploy to PyPi
+name: Publish to PyPI
 
 on:
   push:
-    branches: [ "master" ]
-    tags:
-      - '*'
-  pull_request:
-    branches: [ "master" ]
+    tags: ["v*"]
 
 permissions:
-    contents: write
+  contents: read
 
 jobs:
-  pure_package:
-    uses: MartinPdeS/MPSActions/.github/workflows/publish_pure_package_to_PyPi.yml@master
+  build:
+    uses: MartinPdeS/MPSActions/.github/workflows/build_pure_package.yml@v2
     with:
-      python-version: "3.11"
+      python_version: "3.11"
+      test_import: OptikTools
+      artifact_identity: wheels-pure
+
+  publish:
+    needs: build
+    permissions:
+      contents: read
+      id-token: write
+    uses: MartinPdeS/MPSActions/.github/workflows/publish_distributions.yml@v2
+    with:
+      registry: pypi
+      artifact_identities: '["wheels-pure"]'
     secrets:
       PYPI_API_TOKEN: ${{ secrets.PYPI_API_TOKEN }}

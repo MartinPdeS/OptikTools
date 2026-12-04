@@ -1,20 +1,28 @@
-name: Deploy Conda Packages
+name: Publish Conda package
 
 on:
   push:
-    branches: [ "master" ]
-    tags: '*'
-  pull_request:
-    branches: [ "master" ]
+    tags: ["v*"]
 
 permissions:
-    contents: write
+  contents: read
 
 jobs:
-  linux:
-    uses: MartinPdeS/MPSActions/.github/workflows/publish_compiled_package_to_anaconda.yml@master
+  build:
+    uses: MartinPdeS/MPSActions/.github/workflows/build_conda_package.yml@v2
     with:
-      python_versions: '["3.11", "3.12", "3.13"]'
-      os_list: '["ubuntu-latest", "macos-latest", "windows-latest"]'
+      os: ubuntu-latest
+      python_version: "3.11"
+      package_name: optiktools
+      test_import: OptikTools
+      recipe_path: .
+
+  publish:
+    needs: build
+    uses: MartinPdeS/MPSActions/.github/workflows/publish_distributions.yml@v2
+    with:
+      registry: conda
+      artifact_identities: '["conda-package-ubuntu-latest-py3.11"]'
+      package_name: optiktools
     secrets:
       ANACONDA_API_TOKEN: ${{ secrets.ANACONDA_API_TOKEN }}

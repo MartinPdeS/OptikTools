@@ -398,7 +398,7 @@ class PolarizationState:
         y_grid = np.sin(theta_grid) * np.sin(phi_grid)
         z_grid = np.cos(theta_grid)
 
-        figure, ax = plt.figure()
+        figure = plt.figure()
         ax = figure.add_subplot(111, projection="3d")
         ax.plot_wireframe(x_grid, y_grid, z_grid, linewidth=0.5, alpha=0.3)
         ax.scatter([s1], [s2], [s3], s=60, depthshade=True, label="Stokes vector")
