@@ -45,7 +45,7 @@ testing = ["martinpdes-maintenance[testing]"]
 documentation = ["MartinPdeS-docs"]
 
 dev = [
-    "flake8 ==7.1.1",
+    "flake8 ==7.3.0",
 ]
 
 [project.urls]
