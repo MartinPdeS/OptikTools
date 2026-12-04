@@ -1,0 +1,29 @@
+﻿OptikTools.components.IdealLinearPolarizer
+==========================================
+
+.. currentmodule:: OptikTools.components
+
+.. autoclass:: IdealLinearPolarizer
+
+   
+   .. automethod:: __init__
+
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+   
+      ~IdealLinearPolarizer.__init__
+      ~IdealLinearPolarizer.apply_to_beam
+   
+   
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~IdealLinearPolarizer.transmission_axis_angle
+   
+   
