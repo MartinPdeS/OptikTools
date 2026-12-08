@@ -3,5 +3,10 @@
     "name": "latest",
     "version": "latest",
     "url": "https://martinpdes.github.io/OptikTools/docs/latest"
+  },
+  {
+    "name": "v0.0.1",
+    "version": "v0.0.1",
+    "url": "https://martinpdes.github.io/OptikTools/docs/v0.0.1"
   }
 ]

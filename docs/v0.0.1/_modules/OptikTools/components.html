@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" data-theme="auto">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OptikTools.components &#8212; OptikTools 0.0.1 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../_static/default.css?v=265c6c44" />
+    <link rel="stylesheet" type="text/css" href="../../_static/martinpdes_layout.css?v=cb7b8a55" />
+    <link rel="stylesheet" type="text/css" href="../../_static/martinpdes_brand.css?v=51269e3d" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../_static/documentation_options.js?v=f539c95a"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/OptikTools/components';</script>
+    <script>
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://raw.githubusercontent.com/MartinPdeS/OptikTools/documentation_page/version_switcher.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.0.1';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner =
+            true;
+        </script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="icon" href="../../_static/thumbnail.png"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.0.1" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  
+    
+    <body data-default-mode="auto"
+          data-mpd-layout="docs"
+          data-mpd-single-logo>
+  
+
+  
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+    <div class="mpd-masthead d-print-none">
+      <div class="mpd-masthead-inner bd-page-width">
+        <span class="mpd-byline">
+          <span class="mpd-mark" aria-hidden="true"></span>
+          <span>Martin Poinsinet de Sivry-Houle</span>
+        </span>
+        
+          <a class="mpd-projects-link" href="https://github.com/MartinPdeS?tab=repositories">
+            Projects <span aria-hidden="true">↗</span>
+          </a>
+        
+      </div>
+    </div>
+  
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../_static/thumbnail.png" class="logo__image only-light" alt=""/>
+    <img src="../../_static/thumbnail.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">OptikTools</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../code.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../gallery/index.html">
+    Examples Gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../references.html">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-2"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-2"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-2"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-2">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/MartinPdeS/OptikTools" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/OptikTools/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-box fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://anaconda.org/MartinPdeS/OptikTools" title="Anaconda" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">Anaconda</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../code.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../gallery/index.html">
+    Examples Gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../references.html">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-3"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-3"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-3"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-3">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/MartinPdeS/OptikTools" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/OptikTools/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-box fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://anaconda.org/MartinPdeS/OptikTools" title="Anaconda" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">Anaconda</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">OptikTools.components</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for OptikTools.components</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""</span>
+<span class="sd">optical_beams_explicit.py</span>
+
+<span class="sd">Elliptical Gaussian beam modeling with units (pint), polarization (Jones vectors),</span>
+<span class="sd">and common optical components. All names are explicit; no abbreviations.</span>
+
+<span class="sd">Dependencies: pint, numpy, matplotlib</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">TypedUnit</span><span class="w"> </span><span class="kn">import</span> <span class="n">ureg</span><span class="p">,</span> <span class="n">Length</span><span class="p">,</span> <span class="n">Angle</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">replace</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Literal</span><span class="p">,</span> <span class="n">Tuple</span><span class="p">,</span> <span class="n">List</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pydantic.dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">OptikTools</span><span class="w"> </span><span class="kn">import</span> <span class="n">polarization</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">OptikTools.beam</span><span class="w"> </span><span class="kn">import</span> <span class="n">EllipticalGaussianBeam</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">OptikTools.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">config_dict</span>
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"BeamExpander"</span><span class="p">,</span>
+    <span class="s2">"CylindricalTelescope"</span><span class="p">,</span>
+    <span class="s2">"ThinFocusingLens"</span><span class="p">,</span>
+    <span class="s2">"IdealLinearPolarizer"</span><span class="p">,</span>
+    <span class="s2">"GeneralWavePlate"</span><span class="p">,</span>
+    <span class="s2">"HalfWavePlate"</span><span class="p">,</span>
+    <span class="s2">"QuarterWavePlate"</span><span class="p">,</span>
+    <span class="s2">"IdealFaradayPolarizationRotator"</span><span class="p">,</span>
+    <span class="s2">"IdealPolarizingBeamSplitterCube"</span><span class="p">,</span>
+    <span class="s2">"OpticalComponentSequence"</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="c1"># --------------------------- Optical components ------------------------------</span>
+
+<div class="viewcode-block" id="BeamExpander">
+<a class="viewcode-back" href="../../generated/OptikTools.components.BeamExpander.html#OptikTools.components.BeamExpander">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">config</span><span class="o">=</span><span class="n">config_dict</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">BeamExpander</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    A beam expander model.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    linear_magnification : float</span>
+<span class="sd">        The linear magnification factor of the beam expander.</span>
+<span class="sd">    optical_throughput : float, optional</span>
+<span class="sd">        The optical throughput of the beam expander (default is 1.0).</span>
+<span class="sd">    """</span>
+    <span class="n">linear_magnification</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="n">optical_throughput</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0</span>
+
+<div class="viewcode-block" id="BeamExpander.apply_to_beam">
+<a class="viewcode-back" href="../../generated/OptikTools.components.BeamExpander.html#OptikTools.components.BeamExpander.apply_to_beam">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply_to_beam</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_beam</span><span class="p">:</span> <span class="n">EllipticalGaussianBeam</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">EllipticalGaussianBeam</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Apply the beam expander to the input beam.</span>
+
+<span class="sd">        Parameters</span>
+<span class="sd">        ----------</span>
+<span class="sd">        input_beam : EllipticalGaussianBeam</span>
+<span class="sd">            The input beam to be expanded.</span>
+
+<span class="sd">        Returns</span>
+<span class="sd">        -------</span>
+<span class="sd">        EllipticalGaussianBeam</span>
+<span class="sd">            The expanded output beam.</span>
+<span class="sd">        """</span>
+        <span class="k">return</span> <span class="n">replace</span><span class="p">(</span>
+            <span class="n">input_beam</span><span class="p">,</span>
+            <span class="n">beam_waist_radius_x</span><span class="o">=</span><span class="n">input_beam</span><span class="o">.</span><span class="n">beam_waist_radius_x</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">linear_magnification</span><span class="p">,</span>
+            <span class="n">beam_waist_radius_y</span><span class="o">=</span><span class="n">input_beam</span><span class="o">.</span><span class="n">beam_waist_radius_y</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">linear_magnification</span><span class="p">,</span>
+            <span class="n">optical_power</span><span class="o">=</span><span class="n">input_beam</span><span class="o">.</span><span class="n">optical_power</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">optical_throughput</span>
+        <span class="p">)</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;BeamExpander linear magnification=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">linear_magnification</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> *, optical throughput=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">optical_throughput</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">&gt;"</span></div>
+
+
+<div class="viewcode-block" id="CylindricalTelescope">
+<a class="viewcode-back" href="../../generated/OptikTools.components.CylindricalTelescope.html#OptikTools.components.CylindricalTelescope">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">config</span><span class="o">=</span><span class="n">config_dict</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">CylindricalTelescope</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    A cylindrical Keplerian telescope model.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    focal_length_element_1 : Length</span>
+<span class="sd">        Focal length of the first optical element.</span>
+<span class="sd">    focal_length_element_2 : Length</span>
+<span class="sd">        Focal length of the second optical element.</span>
+<span class="sd">    acted_axis : Literal["x", "y"], optional</span>
+<span class="sd">        The axis along which the telescope acts (default is "x").</span>
+<span class="sd">    optical_throughput : float, optional</span>
+<span class="sd">        The optical throughput of the telescope (default is 1.0).</span>
+<span class="sd">    """</span>
+    <span class="n">focal_length_element_1</span><span class="p">:</span> <span class="n">Length</span>
+    <span class="n">focal_length_element_2</span><span class="p">:</span> <span class="n">Length</span>
+    <span class="n">acted_axis</span><span class="p">:</span> <span class="n">Literal</span><span class="p">[</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"y"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"x"</span>
+    <span class="n">optical_throughput</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">__post_init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">linear_magnification</span> <span class="o">=</span> <span class="nb">abs</span><span class="p">((</span><span class="bp">self</span><span class="o">.</span><span class="n">focal_length_element_2</span> <span class="o">/</span> <span class="bp">self</span><span class="o">.</span><span class="n">focal_length_element_1</span><span class="p">)</span><span class="o">.</span><span class="n">to_base_units</span><span class="p">()</span><span class="o">.</span><span class="n">m</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">optical_throughput</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">optical_throughput</span><span class="p">)</span>
+
+<div class="viewcode-block" id="CylindricalTelescope.apply_to_beam">
+<a class="viewcode-back" href="../../generated/OptikTools.components.CylindricalTelescope.html#OptikTools.components.CylindricalTelescope.apply_to_beam">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply_to_beam</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_beam</span><span class="p">:</span> <span class="n">EllipticalGaussianBeam</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">EllipticalGaussianBeam</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Apply the cylindrical Keplerian telescope model to the input beam.</span>
+
+<span class="sd">        Parameters</span>
+<span class="sd">        ----------</span>
+<span class="sd">        input_beam : EllipticalGaussianBeam</span>
+<span class="sd">            The input beam to which the telescope model is applied.</span>
+
+<span class="sd">        Returns</span>
+<span class="sd">        -------</span>
+<span class="sd">        EllipticalGaussianBeam</span>
+<span class="sd">            The output beam after applying the telescope model.</span>
+<span class="sd">        """</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">acted_axis</span> <span class="o">==</span> <span class="s2">"x"</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">replace</span><span class="p">(</span>
+                <span class="n">input_beam</span><span class="p">,</span>
+                <span class="n">beam_waist_radius_x</span><span class="o">=</span><span class="n">input_beam</span><span class="o">.</span><span class="n">beam_waist_radius_x</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">linear_magnification</span><span class="p">,</span>
+                <span class="n">optical_power</span><span class="o">=</span><span class="n">input_beam</span><span class="o">.</span><span class="n">optical_power</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">optical_throughput</span>
+            <span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">replace</span><span class="p">(</span>
+                <span class="n">input_beam</span><span class="p">,</span>
+                <span class="n">beam_waist_radius_y</span><span class="o">=</span><span class="n">input_beam</span><span class="o">.</span><span class="n">beam_waist_radius_y</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">linear_magnification</span><span class="p">,</span>
+                <span class="n">optical_power</span><span class="o">=</span><span class="n">input_beam</span><span class="o">.</span><span class="n">optical_power</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">optical_throughput</span>
+            <span class="p">)</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;CylindricalTelescope acted_axis=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">acted_axis</span><span class="si">}</span><span class="s2">, linear magnification=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">linear_magnification</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> *, optical throughput=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">optical_throughput</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">&gt;"</span></div>
+
+
+
+<div class="viewcode-block" id="ThinFocusingLens">
+<a class="viewcode-back" href="../../generated/OptikTools.components.ThinFocusingLens.html#OptikTools.components.ThinFocusingLens">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">config</span><span class="o">=</span><span class="n">config_dict</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">ThinFocusingLens</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    A thin focusing lens model.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    focal_length : Length</span>
+<span class="sd">        Focal length of the lens.</span>
+<span class="sd">    optical_throughput : float, optional</span>
+<span class="sd">        The optical throughput of the lens (default is 1.0).</span>
+<span class="sd">    """</span>
+    <span class="n">focal_length</span><span class="p">:</span> <span class="n">Length</span>
+    <span class="n">optical_throughput</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0</span>
+
+<div class="viewcode-block" id="ThinFocusingLens.apply_to_beam">
+<a class="viewcode-back" href="../../generated/OptikTools.components.ThinFocusingLens.html#OptikTools.components.ThinFocusingLens.apply_to_beam">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply_to_beam</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">beam</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">focus_collimated_beam</span><span class="p">(</span><span class="n">beam</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="ThinFocusingLens.focus_collimated_beam">
+<a class="viewcode-back" href="../../generated/OptikTools.components.ThinFocusingLens.html#OptikTools.components.ThinFocusingLens.focus_collimated_beam">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">focus_collimated_beam</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">pupil_beam</span><span class="p">:</span> <span class="n">EllipticalGaussianBeam</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">EllipticalGaussianBeam</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Focus a collimated beam using the lens.</span>
+
+<span class="sd">        Parameters</span>
+<span class="sd">        ----------</span>
+<span class="sd">        pupil_beam : EllipticalGaussianBeam</span>
+<span class="sd">            The collimated beam to be focused.</span>
+
+<span class="sd">        Returns</span>
+<span class="sd">        -------</span>
+<span class="sd">        EllipticalGaussianBeam</span>
+<span class="sd">            The focused output beam.</span>
+<span class="sd">        """</span>
+        <span class="c1"># Gaussian waist at focus: w0 = λ f / (π w_pupil)</span>
+        <span class="n">waist_x</span> <span class="o">=</span> <span class="p">(</span><span class="n">pupil_beam</span><span class="o">.</span><span class="n">vacuum_wavelength</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">focal_length</span> <span class="o">/</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">pupil_beam</span><span class="o">.</span><span class="n">beam_waist_radius_x</span><span class="p">))</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">ureg</span><span class="o">.</span><span class="n">meter</span><span class="p">)</span>
+        <span class="n">waist_y</span> <span class="o">=</span> <span class="p">(</span><span class="n">pupil_beam</span><span class="o">.</span><span class="n">vacuum_wavelength</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">focal_length</span> <span class="o">/</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">pupil_beam</span><span class="o">.</span><span class="n">beam_waist_radius_y</span><span class="p">))</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">ureg</span><span class="o">.</span><span class="n">meter</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">EllipticalGaussianBeam</span><span class="o">.</span><span class="n">from_waists</span><span class="p">(</span>
+            <span class="n">vacuum_wavelength</span><span class="o">=</span><span class="n">pupil_beam</span><span class="o">.</span><span class="n">vacuum_wavelength</span><span class="p">,</span>
+            <span class="n">beam_waist_radius_x</span><span class="o">=</span><span class="n">waist_x</span><span class="p">,</span>
+            <span class="n">beam_waist_radius_y</span><span class="o">=</span><span class="n">waist_y</span><span class="p">,</span>
+            <span class="n">polarization_state</span><span class="o">=</span><span class="n">pupil_beam</span><span class="o">.</span><span class="n">polarization_state</span><span class="o">.</span><span class="n">copy</span><span class="p">(),</span>
+            <span class="n">optical_power</span><span class="o">=</span><span class="n">pupil_beam</span><span class="o">.</span><span class="n">optical_power</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">optical_throughput</span>
+        <span class="p">)</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;ThinFocusingLens focal length=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">focal_length</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s1">'mm'</span><span class="p">)</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">, optical throughput=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">optical_throughput</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">&gt;"</span></div>
+
+
+<span class="c1"># ------------------------ Polarization components ----------------------------</span>
+
+<div class="viewcode-block" id="IdealLinearPolarizer">
+<a class="viewcode-back" href="../../generated/OptikTools.components.IdealLinearPolarizer.html#OptikTools.components.IdealLinearPolarizer">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">config</span><span class="o">=</span><span class="n">config_dict</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">IdealLinearPolarizer</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    An ideal linear polarizer.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    transmission_axis_angle : Angle</span>
+<span class="sd">        The angle of the transmission axis of the polarizer.</span>
+<span class="sd">    """</span>
+
+    <span class="n">transmission_axis_angle</span><span class="p">:</span> <span class="n">Angle</span>
+
+<div class="viewcode-block" id="IdealLinearPolarizer.apply_to_beam">
+<a class="viewcode-back" href="../../generated/OptikTools.components.IdealLinearPolarizer.html#OptikTools.components.IdealLinearPolarizer.apply_to_beam">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply_to_beam</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_beam</span><span class="p">:</span> <span class="n">EllipticalGaussianBeam</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">EllipticalGaussianBeam</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Apply the polarizer to the input beam.</span>
+
+<span class="sd">        Parameters</span>
+<span class="sd">        ----------</span>
+<span class="sd">        input_beam : EllipticalGaussianBeam</span>
+<span class="sd">            The input beam to be polarized.</span>
+
+<span class="sd">        Returns</span>
+<span class="sd">        -------</span>
+<span class="sd">        EllipticalGaussianBeam</span>
+<span class="sd">            The polarized output beam.</span>
+<span class="sd">        """</span>
+        <span class="n">R_to_local</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="o">-</span><span class="bp">self</span><span class="o">.</span><span class="n">transmission_axis_angle</span><span class="p">)</span>
+        <span class="n">E_in_lab</span> <span class="o">=</span> <span class="n">input_beam</span><span class="o">.</span><span class="n">polarization_state</span><span class="o">.</span><span class="n">jones_vector</span>
+        <span class="n">E_local</span> <span class="o">=</span> <span class="n">R_to_local</span> <span class="o">@</span> <span class="n">E_in_lab</span>
+
+        <span class="c1"># 2) Ideal linear polarizer: keep only the local x component</span>
+        <span class="n">E_local_after</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">E_local</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="mf">0.0</span> <span class="o">+</span> <span class="mf">0.0</span><span class="n">j</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">complex128</span><span class="p">)</span>
+
+        <span class="c1"># 3) Return to lab basis</span>
+        <span class="n">R_to_lab</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">transmission_axis_angle</span><span class="p">)</span>
+        <span class="n">E_out_lab</span> <span class="o">=</span> <span class="n">R_to_lab</span> <span class="o">@</span> <span class="n">E_local_after</span>
+
+        <span class="c1"># 4) Power transmission fraction (since ||E||=1, this is |Ex_local|^2)</span>
+        <span class="n">S0_in</span><span class="p">,</span> <span class="o">*</span><span class="n">_</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">compute_stokes_parameters_from_jones</span><span class="p">(</span><span class="n">E_in_lab</span><span class="p">)</span>
+        <span class="n">S0_out</span><span class="p">,</span> <span class="o">*</span><span class="n">_</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">compute_stokes_parameters_from_jones</span><span class="p">(</span><span class="n">E_out_lab</span><span class="p">)</span>
+        <span class="n">transmitted_fraction</span> <span class="o">=</span> <span class="mf">0.0</span> <span class="k">if</span> <span class="n">S0_in</span> <span class="o">==</span> <span class="mf">0.0</span> <span class="k">else</span> <span class="p">(</span><span class="n">S0_out</span> <span class="o">/</span> <span class="n">S0_in</span><span class="p">)</span>
+
+        <span class="c1"># 5) Normalize Jones for the new polarization state (unless completely extinguished)</span>
+        <span class="k">if</span> <span class="n">S0_out</span> <span class="o">&gt;</span> <span class="mf">0.0</span><span class="p">:</span>
+            <span class="n">E_out_unit</span> <span class="o">=</span> <span class="n">E_out_lab</span> <span class="o">/</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">E_out_lab</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="c1"># If extinguished numerically, define state as linear along the transmission axis</span>
+            <span class="n">E_out_unit</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">create_jones_vector_for_linear_polarization</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">transmission_axis_angle</span><span class="p">)</span>
+
+        <span class="n">new_polarization_state</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">PolarizationState</span><span class="o">.</span><span class="n">from_jones_vector</span><span class="p">(</span><span class="n">E_out_unit</span><span class="p">)</span>
+        <span class="n">new_optical_power</span> <span class="o">=</span> <span class="n">input_beam</span><span class="o">.</span><span class="n">optical_power</span> <span class="o">*</span> <span class="n">transmitted_fraction</span>
+
+        <span class="c1"># 6) Beam geometry unchanged; update polarization and power</span>
+        <span class="k">return</span> <span class="n">replace</span><span class="p">(</span>
+            <span class="n">input_beam</span><span class="p">,</span>
+            <span class="n">polarization_state</span><span class="o">=</span><span class="n">new_polarization_state</span><span class="p">,</span>
+            <span class="n">optical_power</span><span class="o">=</span><span class="n">new_optical_power</span><span class="p">,</span>
+        <span class="p">)</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;IdealLinearPolarizer</span><span class="se">\n</span><span class="s2"> transmission axis angle=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">transmission_axis_angle</span><span class="si">:</span><span class="s2">~P</span><span class="si">}</span><span class="s2">&gt;"</span></div>
+
+
+
+<div class="viewcode-block" id="GeneralWavePlate">
+<a class="viewcode-back" href="../../generated/OptikTools.components.GeneralWavePlate.html#OptikTools.components.GeneralWavePlate">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">config</span><span class="o">=</span><span class="n">config_dict</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">GeneralWavePlate</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    A general wave plate model.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    retardance : Angle</span>
+<span class="sd">        The retardance of the wave plate.</span>
+<span class="sd">    fast_axis_angle : Angle</span>
+<span class="sd">        The angle of the fast axis of the wave plate.</span>
+<span class="sd">    """</span>
+    <span class="n">retardance</span><span class="p">:</span> <span class="n">Angle</span>
+    <span class="n">fast_axis_angle</span><span class="p">:</span> <span class="n">Angle</span>
+
+<div class="viewcode-block" id="GeneralWavePlate.apply_to_beam">
+<a class="viewcode-back" href="../../generated/OptikTools.components.GeneralWavePlate.html#OptikTools.components.GeneralWavePlate.apply_to_beam">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply_to_beam</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_beam</span><span class="p">:</span> <span class="n">EllipticalGaussianBeam</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">EllipticalGaussianBeam</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Apply the wave plate to the input beam.</span>
+
+<span class="sd">        Parameters</span>
+<span class="sd">        ----------</span>
+<span class="sd">        input_beam : EllipticalGaussianBeam</span>
+<span class="sd">            The input beam to be affected by the wave plate.</span>
+
+<span class="sd">        Returns</span>
+<span class="sd">        -------</span>
+<span class="sd">        EllipticalGaussianBeam</span>
+<span class="sd">            The output beam after passing through the wave plate.</span>
+<span class="sd">        """</span>
+        <span class="c1"># 1) Rotate field into retarder eigenbasis (fast axis aligned to local x)</span>
+        <span class="n">R_to_local</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="o">-</span><span class="bp">self</span><span class="o">.</span><span class="n">fast_axis_angle</span><span class="p">)</span>
+
+        <span class="c1"># 2) Apply the phase retardance between local axes (fast vs slow)</span>
+        <span class="n">J_delta</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span>
+            <span class="p">[[</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="n">j</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">retardance</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s1">'radian'</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">),</span> <span class="mf">0.0</span><span class="p">],</span>
+             <span class="p">[</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">+</span><span class="mi">1</span><span class="n">j</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">retardance</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s1">'radian'</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">)]],</span>
+            <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">complex128</span>
+        <span class="p">)</span>
+
+        <span class="c1"># 3) Rotate back to lab basis</span>
+        <span class="n">R_to_lab</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">fast_axis_angle</span><span class="p">)</span>
+
+        <span class="c1"># 4) Propagate the Jones vector (use the underlying vector, not the object)</span>
+        <span class="n">E_in</span> <span class="o">=</span> <span class="n">input_beam</span><span class="o">.</span><span class="n">polarization_state</span><span class="o">.</span><span class="n">jones_vector</span>
+        <span class="n">E_out</span> <span class="o">=</span> <span class="n">R_to_lab</span> <span class="o">@</span> <span class="p">(</span><span class="n">J_delta</span> <span class="o">@</span> <span class="p">(</span><span class="n">R_to_local</span> <span class="o">@</span> <span class="n">E_in</span><span class="p">))</span>
+
+        <span class="c1"># 5) Normalize Jones (retarder is lossless) and update polarization state</span>
+        <span class="n">E_out</span> <span class="o">/=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">E_out</span><span class="p">)</span>
+        <span class="n">new_pol</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">PolarizationState</span><span class="o">.</span><span class="n">from_jones_vector</span><span class="p">(</span><span class="n">E_out</span><span class="p">)</span>
+
+        <span class="c1"># 6) Geometry unchanged; power unchanged (ideal retarder)</span>
+        <span class="k">return</span> <span class="n">replace</span><span class="p">(</span><span class="n">input_beam</span><span class="p">,</span> <span class="n">polarization_state</span><span class="o">=</span><span class="n">new_pol</span><span class="p">)</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;GeneralWavePlate</span><span class="se">\n</span><span class="s2"> retardance=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">retardance</span><span class="si">:</span><span class="s2">~P</span><span class="si">}</span><span class="se">\n</span><span class="s2"> fast axis angle=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">fast_axis_angle</span><span class="si">:</span><span class="s2">~P</span><span class="si">}</span><span class="s2">&gt;"</span></div>
+
+
+
+<div class="viewcode-block" id="HalfWavePlate">
+<a class="viewcode-back" href="../../generated/OptikTools.components.HalfWavePlate.html#OptikTools.components.HalfWavePlate">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">HalfWavePlate</span><span class="p">(</span><span class="n">GeneralWavePlate</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    A half-wave plate model.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    fast_axis_angle : Angle</span>
+<span class="sd">        The angle of the fast axis of the half-wave plate.</span>
+<span class="sd">    """</span>
+<div class="viewcode-block" id="HalfWavePlate.__init__">
+<a class="viewcode-back" href="../../generated/OptikTools.components.HalfWavePlate.html#OptikTools.components.HalfWavePlate.__init__">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fast_axis_angle</span><span class="p">:</span> <span class="n">Angle</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">retardance</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">radian</span><span class="p">,</span> <span class="n">fast_axis_angle</span><span class="o">=</span><span class="n">fast_axis_angle</span><span class="p">)</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;HalfWavePlate</span><span class="se">\n</span><span class="s2"> fast axis angle=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">fast_axis_angle</span><span class="si">:</span><span class="s2">~P</span><span class="si">}</span><span class="s2">&gt;"</span></div>
+
+
+<div class="viewcode-block" id="QuarterWavePlate">
+<a class="viewcode-back" href="../../generated/OptikTools.components.QuarterWavePlate.html#OptikTools.components.QuarterWavePlate">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">QuarterWavePlate</span><span class="p">(</span><span class="n">GeneralWavePlate</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    A quarter-wave plate model.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    fast_axis_angle : Angle</span>
+<span class="sd">        The angle of the fast axis of the quarter-wave plate.</span>
+<span class="sd">    """</span>
+<div class="viewcode-block" id="QuarterWavePlate.__init__">
+<a class="viewcode-back" href="../../generated/OptikTools.components.QuarterWavePlate.html#OptikTools.components.QuarterWavePlate.__init__">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fast_axis_angle</span><span class="p">:</span> <span class="n">Angle</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">retardance</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">/</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">radian</span><span class="p">,</span> <span class="n">fast_axis_angle</span><span class="o">=</span><span class="n">fast_axis_angle</span><span class="p">)</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;QuarterWavePlate</span><span class="se">\n</span><span class="s2"> fast axis angle=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">fast_axis_angle</span><span class="si">:</span><span class="s2">~P</span><span class="si">}</span><span class="s2">&gt;"</span></div>
+
+
+
+<div class="viewcode-block" id="IdealFaradayPolarizationRotator">
+<a class="viewcode-back" href="../../generated/OptikTools.components.IdealFaradayPolarizationRotator.html#OptikTools.components.IdealFaradayPolarizationRotator">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">config</span><span class="o">=</span><span class="n">config_dict</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">IdealFaradayPolarizationRotator</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    An ideal Faraday polarization rotator.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    rotation_angle : Angle</span>
+<span class="sd">        The angle of rotation of the polarization.</span>
+<span class="sd">    """</span>
+    <span class="n">rotation_angle</span><span class="p">:</span> <span class="n">Angle</span>
+
+<div class="viewcode-block" id="IdealFaradayPolarizationRotator.apply_to_beam">
+<a class="viewcode-back" href="../../generated/OptikTools.components.IdealFaradayPolarizationRotator.html#OptikTools.components.IdealFaradayPolarizationRotator.apply_to_beam">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply_to_beam</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_beam</span><span class="p">:</span> <span class="n">EllipticalGaussianBeam</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">EllipticalGaussianBeam</span><span class="p">:</span>
+        <span class="n">output_jones</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">create_jones_vector_for_linear_polarization</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">rotation_angle</span><span class="p">)</span> <span class="o">@</span> <span class="n">input_beam</span><span class="o">.</span><span class="n">polarization_state</span>
+        <span class="k">return</span> <span class="n">replace</span><span class="p">(</span><span class="n">input_beam</span><span class="p">,</span> <span class="n">polarization_state</span><span class="o">=</span><span class="n">output_jones</span> <span class="o">/</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">output_jones</span><span class="p">))</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;IdealFaradayPolarizationRotator</span><span class="se">\n</span><span class="s2"> rotation angle degree=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">rotation_angle</span><span class="si">:</span><span class="s2">~P</span><span class="si">}</span><span class="s2">&gt;"</span></div>
+
+
+
+<div class="viewcode-block" id="IdealPolarizingBeamSplitterCube">
+<a class="viewcode-back" href="../../generated/OptikTools.components.IdealPolarizingBeamSplitterCube.html#OptikTools.components.IdealPolarizingBeamSplitterCube">[docs]</a>
+<span class="nd">@dataclass</span><span class="p">(</span><span class="n">config</span><span class="o">=</span><span class="n">config_dict</span><span class="p">)</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">IdealPolarizingBeamSplitterCube</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    An ideal polarizing beam splitter (PBS) cube.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    transmission_axis_angle : Angle</span>
+<span class="sd">        The angle of the transmission axis of the PBS.</span>
+<span class="sd">    """</span>
+    <span class="n">transmission_axis_angle</span><span class="p">:</span> <span class="n">Angle</span>
+
+<div class="viewcode-block" id="IdealPolarizingBeamSplitterCube.split_beam">
+<a class="viewcode-back" href="../../generated/OptikTools.components.IdealPolarizingBeamSplitterCube.html#OptikTools.components.IdealPolarizingBeamSplitterCube.split_beam">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">split_beam</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_beam</span><span class="p">:</span> <span class="n">EllipticalGaussianBeam</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">EllipticalGaussianBeam</span><span class="p">,</span> <span class="n">EllipticalGaussianBeam</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Split the input beam into two output beams: transmitted and reflected.</span>
+
+<span class="sd">        Parameters</span>
+<span class="sd">        ----------</span>
+<span class="sd">        input_beam : EllipticalGaussianBeam</span>
+<span class="sd">            The input beam to be split.</span>
+
+<span class="sd">        Returns</span>
+<span class="sd">        -------</span>
+<span class="sd">        Tuple[EllipticalGaussianBeam, EllipticalGaussianBeam]</span>
+<span class="sd">            The transmitted and reflected output beams.</span>
+<span class="sd">        """</span>
+        <span class="n">rotation_to_local</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">create_jones_vector_for_linear_polarization</span><span class="p">(</span><span class="o">-</span><span class="bp">self</span><span class="o">.</span><span class="n">transmission_axis_angle</span><span class="p">)</span>
+        <span class="n">local_jones</span> <span class="o">=</span> <span class="n">rotation_to_local</span> <span class="o">@</span> <span class="n">input_beam</span><span class="o">.</span><span class="n">polarization_state</span>
+        <span class="n">local_component_x</span> <span class="o">=</span> <span class="n">local_jones</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+        <span class="n">local_component_y</span> <span class="o">=</span> <span class="n">local_jones</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+
+        <span class="k">if</span> <span class="nb">abs</span><span class="p">(</span><span class="n">local_component_x</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">transmitted_local</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">local_component_x</span><span class="p">,</span> <span class="mf">0.0</span> <span class="o">+</span> <span class="mf">0.0</span><span class="n">j</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">complex128</span><span class="p">)</span>
+            <span class="n">transmitted_global</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">create_jones_vector_for_linear_polarization</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">transmission_axis_angle</span><span class="p">)</span> <span class="o">@</span> <span class="n">transmitted_local</span>
+            <span class="n">transmitted_global</span> <span class="o">/=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">transmitted_global</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">transmitted_global</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">create_jones_vector_for_linear_polarization</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">transmission_axis_angle</span><span class="p">)</span> <span class="o">@</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">1.0</span> <span class="o">+</span> <span class="mf">0.0</span><span class="n">j</span><span class="p">,</span> <span class="mf">0.0</span> <span class="o">+</span> <span class="mf">0.0</span><span class="n">j</span><span class="p">])</span>
+
+        <span class="k">if</span> <span class="nb">abs</span><span class="p">(</span><span class="n">local_component_y</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">reflected_local</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.0</span> <span class="o">+</span> <span class="mf">0.0</span><span class="n">j</span><span class="p">,</span> <span class="n">local_component_y</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">complex128</span><span class="p">)</span>
+            <span class="n">reflected_global</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">create_jones_vector_for_linear_polarization</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">transmission_axis_angle</span><span class="p">)</span> <span class="o">@</span> <span class="n">reflected_local</span>
+            <span class="n">reflected_global</span> <span class="o">/=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">reflected_global</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">reflected_global</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">create_jones_vector_for_linear_polarization</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">transmission_axis_angle</span><span class="p">)</span> <span class="o">@</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.0</span> <span class="o">+</span> <span class="mf">0.0</span><span class="n">j</span><span class="p">,</span> <span class="mf">1.0</span> <span class="o">+</span> <span class="mf">0.0</span><span class="n">j</span><span class="p">])</span>
+
+        <span class="n">stokes_local_0</span><span class="p">,</span> <span class="o">*</span><span class="n">_</span> <span class="o">=</span> <span class="n">polarization</span><span class="o">.</span><span class="n">compute_stokes_parameters_from_jones</span><span class="p">(</span><span class="n">local_jones</span><span class="p">)</span>
+        <span class="n">transmitted_fraction</span> <span class="o">=</span> <span class="nb">float</span><span class="p">((</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">local_component_x</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">real</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="n">stokes_local_0</span><span class="p">,</span> <span class="mf">1e-16</span><span class="p">))</span>
+        <span class="n">reflected_fraction</span> <span class="o">=</span> <span class="nb">float</span><span class="p">((</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">local_component_y</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">real</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="n">stokes_local_0</span><span class="p">,</span> <span class="mf">1e-16</span><span class="p">))</span>
+
+        <span class="n">transmitted_beam</span> <span class="o">=</span> <span class="n">replace</span><span class="p">(</span>
+            <span class="n">input_beam</span><span class="p">,</span>
+            <span class="n">polarization_state</span><span class="o">=</span><span class="n">transmitted_global</span><span class="p">,</span>
+            <span class="n">optical_power</span><span class="o">=</span><span class="n">input_beam</span><span class="o">.</span><span class="n">optical_power</span> <span class="o">*</span> <span class="n">transmitted_fraction</span>
+        <span class="p">)</span>
+
+        <span class="n">reflected_beam</span> <span class="o">=</span> <span class="n">replace</span><span class="p">(</span>
+            <span class="n">input_beam</span><span class="p">,</span>
+            <span class="n">polarization_state</span><span class="o">=</span><span class="n">reflected_global</span><span class="p">,</span>
+            <span class="n">optical_power</span><span class="o">=</span><span class="n">input_beam</span><span class="o">.</span><span class="n">optical_power</span> <span class="o">*</span> <span class="n">reflected_fraction</span>
+        <span class="p">)</span>
+
+        <span class="k">return</span> <span class="n">transmitted_beam</span><span class="p">,</span> <span class="n">reflected_beam</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;IdealPolarizingBeamSplitterCube</span><span class="se">\n</span><span class="s2"> transmission axis angle=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">transmission_axis_angle</span><span class="si">:</span><span class="s2">~P</span><span class="si">}</span><span class="s2">&gt;"</span></div>
+
+
+<span class="c1"># --------------------------- Optional: optical train -------------------------</span>
+
+<div class="viewcode-block" id="OpticalComponentSequence">
+<a class="viewcode-back" href="../../generated/OptikTools.components.OpticalComponentSequence.html#OptikTools.components.OpticalComponentSequence">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">OpticalComponentSequence</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Simple sequencer for components that expose a method named apply_to_beam.</span>
+<span class="sd">    """</span>
+<div class="viewcode-block" id="OpticalComponentSequence.__init__">
+<a class="viewcode-back" href="../../generated/OptikTools.components.OpticalComponentSequence.html#OptikTools.components.OpticalComponentSequence.__init__">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">component_list</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">object</span><span class="p">]):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">component_list</span> <span class="o">=</span> <span class="n">component_list</span></div>
+
+
+<div class="viewcode-block" id="OpticalComponentSequence.apply_to_beam">
+<a class="viewcode-back" href="../../generated/OptikTools.components.OpticalComponentSequence.html#OptikTools.components.OpticalComponentSequence.apply_to_beam">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply_to_beam</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_beam</span><span class="p">:</span> <span class="n">EllipticalGaussianBeam</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">EllipticalGaussianBeam</span><span class="p">:</span>
+        <span class="n">current_beam</span> <span class="o">=</span> <span class="n">input_beam</span>
+        <span class="k">for</span> <span class="n">component</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">component_list</span><span class="p">:</span>
+            <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">component</span><span class="p">,</span> <span class="s2">"apply_to_beam"</span><span class="p">):</span>
+                <span class="n">current_beam</span> <span class="o">=</span> <span class="n">component</span><span class="o">.</span><span class="n">apply_to_beam</span><span class="p">(</span><span class="n">current_beam</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">TypeError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Component </span><span class="si">{</span><span class="n">component</span><span class="si">}</span><span class="s2"> does not implement apply_to_beam"</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">current_beam</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;OpticalComponentSequence number of components=</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">component_list</span><span class="p">)</span><span class="si">}</span><span class="s2">&gt;"</span></div>
+
+
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+  
+    <div class="footer-items__center">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright Martin Poinsinet de Sivry-Houle.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+</div>
+
+  </footer>
+  </body>
+</html>
