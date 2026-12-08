@@ -24,7 +24,7 @@ keywords = ["refractive index", "optics"]
 dependencies = [
     "pydantic",
     "numpy",
-    "MPSPlots",
+    "matplotlib",
     "TypedUnit"
 ]
 

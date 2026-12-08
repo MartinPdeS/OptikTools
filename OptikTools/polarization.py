@@ -16,7 +16,7 @@ from dataclasses import dataclass
 from typing import Tuple
 import numpy as np
 import matplotlib.pyplot as plt
-from MPSPlots import helper
+from OptikTools._plotting import figure_options
 
 
 def create_rotation_matrix_for_jones(rotation_angle: Angle) -> np.ndarray:
@@ -338,7 +338,7 @@ class PolarizationState:
         )
 
     # ---------------------- Plots ----------------------
-    @helper.post_mpl_plot
+    @figure_options
     def plot_polarization_ellipse(self, ellipse_scale: float = 1.0) -> None:
         """
         Plot the polarization ellipse in the transverse plane (arbitrary units).
@@ -378,7 +378,7 @@ class PolarizationState:
         ax.set_aspect("equal", adjustable="box")
         return figure
 
-    @helper.post_mpl_plot
+    @figure_options
     def plot(self) -> None:
         """
         Plot the normalized Stokes vector (S1/S0, S2/S0, S3/S0) as a point on the Poincaré sphere.

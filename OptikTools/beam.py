@@ -11,7 +11,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from pydantic.dataclasses import dataclass
 from TypedUnit import Length, Power, Dimensionless, ureg
-from MPSPlots import helper
+from OptikTools._plotting import figure_options
 
 from OptikTools.polarization import PolarizationState
 from OptikTools.utils import config_dict
@@ -175,7 +175,7 @@ class EllipticalGaussianBeam:
         )
 
     # ---- Plots ----
-    @helper.post_mpl_plot
+    @figure_options
     def plot_beam_radius_vs_axial_distance(
         self,
         axial_distance_range: Length = 1.0 * ureg.millimeter,
@@ -226,7 +226,7 @@ class EllipticalGaussianBeam:
         plt.grid(True)
         return figure
 
-    @helper.post_mpl_plot
+    @figure_options
     def plot_polarization_ellipse(self, ellipse_scale: float = 1.0) -> None:
         """
         Plot the polarization ellipse of the beam.
@@ -265,7 +265,7 @@ class EllipticalGaussianBeam:
         plt.grid(True)
         return figure
 
-    @helper.post_mpl_plot
+    @figure_options
     def plot_intensity_profile(
         self,
         axial_position: Length = 0.0 * ureg.meter,

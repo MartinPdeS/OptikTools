@@ -1,14 +1,13 @@
 package:
   name: optiktools
-  version: {{ GIT_DESCRIBE_TAG }}
+  version: "0.0.1"
 
 source:
-  path: ../
-  git_url: https://github.com/MartinPdeS/OptikTools.git
+  path: .
 
 build:
   noarch: python
-  script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+  script: SETUPTOOLS_SCM_PRETEND_VERSION="$PKG_VERSION" "$PYTHON" -m pip install . -vv --no-deps --no-build-isolation
   number: 0
 
 channels:
@@ -23,7 +22,9 @@ requirements:
     - setuptools-scm >=8.0
     - pip
   run:
-    - martinpdes::mpsplots
+    - python >=3.10
+    - pydantic
+    - matplotlib-base
     - martinpdes::typedunit
     - numpy
 
