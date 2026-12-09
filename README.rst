@@ -5,16 +5,6 @@ OptikTools
    :alt: OptikTools logo
    :width: 100%
 
-.. list-table::
-   :width: 100%
-   :widths: 35 65
-   :header-rows: 1
-
-   * - Badge
-     - Status
-   * - Coverage
-     - |mps-coverage|
-
 Gaussian beam propagation and polarization through optical components.
 
 Propagate an elliptical Gaussian beam through optical elements and track its radius
@@ -70,6 +60,11 @@ Propagate a Gaussian beam
    # Plot the beam radius vs axial distance
    beam.plot_beam_radius_vs_axial_distance(1.0 * ureg.millimeter)
 
+Project checks
+--------------
+
+|mps-coverage|
+
 Contact
 -------
 
@@ -81,6 +76,6 @@ License
 See the `OptikTools license <https://github.com/MartinPdeS/OptikTools/blob/HEAD/LICENSE>`__ for terms of use.
 
 
-.. |mps-coverage| image:: https://raw.githubusercontent.com/MartinPdeS/OptikTools/python-coverage-comment-action-data/badge.svg
+.. |mps-coverage| image:: https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fraw.githubusercontent.com%2FMartinPdeS%2FOptikTools%2Fpython-coverage-comment-action-data%2Fbadge.svg&query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D%2Ftext%28%29&style=flat&labelColor=282D35&logoColor=white&label=Coverage&logo=codecov&color=505E70
    :alt: Test coverage
    :target: https://htmlpreview.github.io/?https://github.com/MartinPdeS/OptikTools/blob/python-coverage-comment-action-data/htmlcov/index.html
