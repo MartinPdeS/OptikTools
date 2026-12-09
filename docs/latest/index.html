@@ -534,23 +534,17 @@ each axis, optical power, and polarization.</p>
 <h2>Installation<a class="headerlink" href="#installation" title="Link to this heading">#</a></h2>
 <p>Requires Python <code class="docutils literal notranslate"><span class="pre">&gt;=3.10</span></code>.</p>
 <p>For an editable source installation:</p>
-<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/MartinPdeS/OptikTools.git
-<span class="gp">$ </span><span class="nb">cd</span><span class="w"> </span>OptikTools
-<span class="gp">$ </span>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </span>.
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/MartinPdeS/OptikTools.git
+<span class="nb">cd</span><span class="w"> </span>OptikTools
+python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </span>.
 </pre></div>
 </div>
 </section>
 <section id="propagate-a-gaussian-beam">
 <h2>Propagate a Gaussian beam<a class="headerlink" href="#propagate-a-gaussian-beam" title="Link to this heading">#</a></h2>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="sd">"""</span>
-<span class="sd">Basic Gaussian Beam</span>
-<span class="sd">===================</span>
-
-<span class="sd">This example shows how to construct an initial Gaussian beam,</span>
-<span class="sd">inspect its properties, and plot the beam radius evolution.</span>
-<span class="sd">"""</span>
-
-<span class="kn">from</span><span class="w"> </span><span class="nn">TypedUnit</span><span class="w"> </span><span class="kn">import</span> <span class="n">ureg</span>
+<p>This example shows how to construct an initial Gaussian beam,
+inspect its properties, and plot the beam radius evolution.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">TypedUnit</span><span class="w"> </span><span class="kn">import</span> <span class="n">ureg</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">OptikTools.beam</span><span class="w"> </span><span class="kn">import</span> <span class="n">EllipticalGaussianBeam</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">OptikTools.polarization</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolarizationState</span>
@@ -573,10 +567,11 @@ each axis, optical power, and polarization.</p>
 <span class="n">beam</span><span class="o">.</span><span class="n">plot_beam_radius_vs_axial_distance</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">millimeter</span><span class="p">)</span>
 </pre></div>
 </div>
+<p><a class="reference external" href="https://github.com/MartinPdeS/OptikTools/blob/HEAD/docs/examples/basic_gaussian_beam.py">View the example source</a>.</p>
 </section>
 <section id="project-checks">
 <h2>Project checks<a class="headerlink" href="#project-checks" title="Link to this heading">#</a></h2>
-<p><a class="reference external" href="https://htmlpreview.github.io/?https://github.com/MartinPdeS/OptikTools/blob/python-coverage-comment-action-data/htmlcov/index.html"><img alt="Test coverage" src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fraw.githubusercontent.com%2FMartinPdeS%2FOptikTools%2Fpython-coverage-comment-action-data%2Fbadge.svg&amp;query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D%2Ftext%28%29&amp;style=flat&amp;labelColor=282D35&amp;logoColor=white&amp;label=Coverage&amp;logo=codecov&amp;color=505E70" /></a></p>
+<p><a class="reference external" href="https://htmlpreview.github.io/?https://github.com/MartinPdeS/OptikTools/blob/python-coverage-comment-action-data/htmlcov/index.html"><img alt="Test coverage" src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fraw.githubusercontent.com%2FMartinPdeS%2FOptikTools%2Fpython-coverage-comment-action-data%2Fbadge.svg&amp;query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D%2Ftext%28%29&amp;style=flat&amp;labelColor=282D35&amp;logoColor=white&amp;label=Coverage&amp;logo=codecov&amp;color=505E70" style="height: 22px;" /></a></p>
 </section>
 <section id="contact">
 <h2>Contact<a class="headerlink" href="#contact" title="Link to this heading">#</a></h2>
@@ -584,7 +579,7 @@ each axis, optical power, and polarization.</p>
 </section>
 <section id="license">
 <h2>License<a class="headerlink" href="#license" title="Link to this heading">#</a></h2>
-<p>See the <a class="reference external" href="https://github.com/MartinPdeS/OptikTools/blob/HEAD/LICENSE">OptikTools license</a> for terms of use.</p>
+<p>Read the <a class="reference external" href="https://github.com/MartinPdeS/OptikTools/blob/HEAD/LICENSE">OptikTools license</a>.</p>
 <div class="toctree-wrapper compound">
 </div>
 </section>
