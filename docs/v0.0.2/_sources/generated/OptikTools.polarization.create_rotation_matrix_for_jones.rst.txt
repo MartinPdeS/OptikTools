@@ -1,0 +1,6 @@
+﻿OptikTools.polarization.create\_rotation\_matrix\_for\_jones
+============================================================
+
+.. currentmodule:: OptikTools.polarization
+
+.. autofunction:: create_rotation_matrix_for_jones

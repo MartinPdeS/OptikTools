@@ -27,39 +27,6 @@ cylindrical telescope, and focusing lens.
 
 .. GENERATED FROM PYTHON SOURCE LINES 9-50
 
-
-
-.. image-sg:: /gallery/images/sphx_glr_component_sequence_001.png
-   :alt: Intensity at z = 0.00 millimeter
-   :srcset: /gallery/images/sphx_glr_component_sequence_001.png
-   :class: sphx-glr-single-img
-
-
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <EllipticalGaussianBeam>
-      Wavelength (vacuum)       : 405.00 nanometer
-      Beam waist radius (x)     : 3000.00 micrometer
-      Beam waist radius (y)     : 6000.00 micrometer
-      Numerical aperture (x)    : 0.0000 dimensionless
-      Numerical aperture (y)    : 0.0000 dimensionless
-      Polarization azimuth      : 80.00 deg
-      Polarization ellipticity  : -0.00 deg
-      Optical power             : 200.00 milliwatt
-    </EllipticalGaussianBeam>
-
-
-    <Figure size 640x480 with 2 Axes>
-
-
-
-
-
-|
-
 .. code-block:: Python
 
 
@@ -102,12 +69,58 @@ cylindrical telescope, and focusing lens.
     beam_out = optical_system.apply_to_beam(beam)
 
     print(beam_out)
+
+
+
+
+
+.. rst-class:: sphx-glr-script-out
+
+ .. code-block:: none
+
+
+    <EllipticalGaussianBeam>
+      Wavelength (vacuum)       : 405.00 nanometer
+      Beam waist radius (x)     : 3000.00 micrometer
+      Beam waist radius (y)     : 6000.00 micrometer
+      Numerical aperture (x)    : 0.0000 dimensionless
+      Numerical aperture (y)    : 0.0000 dimensionless
+      Polarization azimuth      : 80.00 deg
+      Polarization ellipticity  : -0.00 deg
+      Optical power             : 200.00 milliwatt
+    </EllipticalGaussianBeam>
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 51-52
+
+.. code-block:: Python
+
     beam_out.plot_intensity_profile()
+
+
+
+.. image-sg:: /gallery/images/sphx_glr_component_sequence_001.png
+   :alt: Intensity at z = 0.00 millimeter
+   :srcset: /gallery/images/sphx_glr_component_sequence_001.png
+   :class: sphx-glr-single-img
+
+
+.. rst-class:: sphx-glr-script-out
+
+ .. code-block:: none
+
+
+    <Figure size 640x480 with 2 Axes>
+
+
 
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.182 seconds)
+   **Total running time of the script:** (0 minutes 0.119 seconds)
 
 
 .. _sphx_glr_download_gallery_component_sequence.py:

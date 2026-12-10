@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Polarization States &#8212; OptikTools 0.0.1 documentation</title>
+    <title>Polarization States &#8212; OptikTools 0.0.2 documentation</title>
   
   
   
@@ -45,7 +45,7 @@
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
 <link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../_static/documentation_options.js?v=f539c95a"></script>
+    <script src="../_static/documentation_options.js?v=d58853b1"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
@@ -54,7 +54,7 @@
     <script>
         DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://raw.githubusercontent.com/MartinPdeS/OptikTools/documentation_page/version_switcher.json';
-        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.0.1';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.0.2';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             true;
         </script>
@@ -67,7 +67,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="0.0.1" />
+  <meta name="docsearch:version" content="0.0.2" />
   
     
     <script src="../_static/searchtools.js"></script>
@@ -534,17 +534,6 @@ to download the full example code.</p>
 <span id="sphx-glr-gallery-polarization-state-py"></span><h1>Polarization States<a class="headerlink" href="#polarization-states" title="Link to this heading">#</a></h1>
 <p>This example illustrates linear, circular, and elliptical
 polarization states and plots their ellipses.</p>
-<ul class="sphx-glr-horizontal">
-<li><img src="../_images/sphx_glr_polarization_state_001.png" srcset="../_images/sphx_glr_polarization_state_001.png" alt="Polarization ellipse" class = "sphx-glr-multi-img"/></li>
-<li><img src="../_images/sphx_glr_polarization_state_002.png" srcset="../_images/sphx_glr_polarization_state_002.png" alt="Polarization ellipse" class = "sphx-glr-multi-img"/></li>
-<li><img src="../_images/sphx_glr_polarization_state_003.png" srcset="../_images/sphx_glr_polarization_state_003.png" alt="Polarization ellipse" class = "sphx-glr-multi-img"/></li>
-</ul>
-<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>&lt;Figure size 640x480 with 1 Axes&gt;
-</pre></div>
-</div>
-<div class="line-block">
-<div class="line"><br /></div>
-</div>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span><span class="w">
 </span><span class="kn">from</span><span class="w"> </span><span class="nn">TypedUnit</span><span class="w"> </span><span class="kn">import</span> <span class="n">ureg</span><span class="w">
 </span><span class="w">
@@ -552,22 +541,34 @@ polarization states and plots their ellipses.</p>
 </span><span class="w">
 </span><span class="c1"># Linear at 45°</span><span class="w">
 </span><a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState" title="OptikTools.polarization.PolarizationState"><span class="n">linear_pol</span></a> <span class="o">=</span> <a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-method reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.from_linear_polarization" title="OptikTools.polarization.PolarizationState.from_linear_polarization"><span class="n">PolarizationState</span><span class="o">.</span><span class="n">from_linear_polarization</span></a><span class="p">(</span><span class="mi">45</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">degree</span><span class="p">)</span><span class="w">
-</span><a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-method reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.plot_polarization_ellipse" title="OptikTools.polarization.PolarizationState.plot_polarization_ellipse"><span class="n">linear_pol</span><span class="o">.</span><span class="n">plot_polarization_ellipse</span></a><span class="p">(</span><span class="p">)</span><span class="w">
-</span><span class="w">
-</span><span class="c1"># Right circular</span><span class="w">
+</span></pre></div></div>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-method reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.plot_polarization_ellipse" title="OptikTools.polarization.PolarizationState.plot_polarization_ellipse"><span class="n">linear_pol</span><span class="o">.</span><span class="n">plot_polarization_ellipse</span></a><span class="p">(</span><span class="p">)</span><span class="w">
+</span></pre></div></div>
+<img src="../_images/sphx_glr_polarization_state_001.png" srcset="../_images/sphx_glr_polarization_state_001.png" alt="Polarization ellipse" class = "sphx-glr-single-img"/><div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>&lt;Figure size 640x480 with 1 Axes&gt;
+</pre></div>
+</div>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span class="c1"># Right circular</span><span class="w">
 </span><a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState" title="OptikTools.polarization.PolarizationState"><span class="n">circular_pol</span></a> <span class="o">=</span> <a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-method reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.from_ellipse_parameters" title="OptikTools.polarization.PolarizationState.from_ellipse_parameters"><span class="n">PolarizationState</span><span class="o">.</span><span class="n">from_ellipse_parameters</span></a><span class="p">(</span><span class="w">
 </span>    <span class="n">ellipse_azimuth</span><span class="o">=</span><span class="mf">0.0</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">degree</span><span class="p">,</span> <span class="n">ellipse_ellipticity</span><span class="o">=</span><span class="mi">45</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">degree</span><span class="w">
 </span><span class="p">)</span><span class="w">
-</span><a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-method reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.plot_polarization_ellipse" title="OptikTools.polarization.PolarizationState.plot_polarization_ellipse"><span class="n">circular_pol</span><span class="o">.</span><span class="n">plot_polarization_ellipse</span></a><span class="p">(</span><span class="p">)</span><span class="w">
-</span><span class="w">
-</span><span class="c1"># Elliptical</span><span class="w">
+</span></pre></div></div>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-method reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.plot_polarization_ellipse" title="OptikTools.polarization.PolarizationState.plot_polarization_ellipse"><span class="n">circular_pol</span><span class="o">.</span><span class="n">plot_polarization_ellipse</span></a><span class="p">(</span><span class="p">)</span><span class="w">
+</span></pre></div></div>
+<img src="../_images/sphx_glr_polarization_state_002.png" srcset="../_images/sphx_glr_polarization_state_002.png" alt="Polarization ellipse" class = "sphx-glr-single-img"/><div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>&lt;Figure size 640x480 with 1 Axes&gt;
+</pre></div>
+</div>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span class="c1"># Elliptical</span><span class="w">
 </span><a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState" title="OptikTools.polarization.PolarizationState"><span class="n">elliptical_pol</span></a> <span class="o">=</span> <a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-method reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.from_ellipse_parameters" title="OptikTools.polarization.PolarizationState.from_ellipse_parameters"><span class="n">PolarizationState</span><span class="o">.</span><span class="n">from_ellipse_parameters</span></a><span class="p">(</span><span class="w">
 </span>    <span class="n">ellipse_azimuth</span><span class="o">=</span><span class="mi">30</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">degree</span><span class="p">,</span><span class="w">
 </span>    <span class="n">ellipse_ellipticity</span><span class="o">=</span><span class="mi">20</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">degree</span><span class="p">,</span><span class="w">
 </span><span class="p">)</span><span class="w">
-</span><a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-method reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.plot_polarization_ellipse" title="OptikTools.polarization.PolarizationState.plot_polarization_ellipse"><span class="n">elliptical_pol</span><span class="o">.</span><span class="n">plot_polarization_ellipse</span></a><span class="p">(</span><span class="p">)</span><span class="w">
 </span></pre></div></div>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.369 seconds)</p>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><a class="sphx-glr-backref-module-OptikTools-polarization sphx-glr-backref-type-py-method reference internal" href="../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.plot_polarization_ellipse" title="OptikTools.polarization.PolarizationState.plot_polarization_ellipse"><span class="n">elliptical_pol</span><span class="o">.</span><span class="n">plot_polarization_ellipse</span></a><span class="p">(</span><span class="p">)</span><span class="w">
+</span></pre></div></div>
+<img src="../_images/sphx_glr_polarization_state_003.png" srcset="../_images/sphx_glr_polarization_state_003.png" alt="Polarization ellipse" class = "sphx-glr-single-img"/><div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>&lt;Figure size 640x480 with 1 Axes&gt;
+</pre></div>
+</div>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.243 seconds)</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-gallery-polarization-state-py">
 <div class="sphx-glr-download sphx-glr-download-jupyter docutils container">
 <p><a class="reference download internal" download="" href="../_downloads/f8824cbf21734970d31f42083cd11e36/polarization_state.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">Jupyter</span> <span class="pre">notebook:</span> <span class="pre">polarization_state.ipynb</span></code></a></p>

@@ -31,6 +31,10 @@ beam_rotated = hwp.apply_to_beam(beam)
 print("Before:", beam.compute_polarization_ellipse_parameters())
 print("After :", beam_rotated.compute_polarization_ellipse_parameters())
 
+# %%
+
 # Plot polarization ellipses before and after
 beam.polarization_state.plot_polarization_ellipse()
+
+# %%
 beam_rotated.polarization_state.plot_polarization_ellipse()

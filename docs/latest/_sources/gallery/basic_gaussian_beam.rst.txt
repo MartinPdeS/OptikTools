@@ -24,40 +24,7 @@ Basic Gaussian Beam
 This example shows how to construct an initial Gaussian beam,
 inspect its properties, and plot the beam radius evolution.
 
-.. GENERATED FROM PYTHON SOURCE LINES 8-30
-
-
-
-.. image-sg:: /gallery/images/sphx_glr_basic_gaussian_beam_001.png
-   :alt: Elliptical Gaussian beam radius versus axial distance
-   :srcset: /gallery/images/sphx_glr_basic_gaussian_beam_001.png
-   :class: sphx-glr-single-img
-
-
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-
-    <EllipticalGaussianBeam>
-      Wavelength (vacuum)       : 532.00 nanometer
-      Beam waist radius (x)     : 1.69 micrometer
-      Beam waist radius (y)     : 1.69 micrometer
-      Numerical aperture (x)    : 0.1000 dimensionless
-      Numerical aperture (y)    : 0.1000 dimensionless
-      Polarization azimuth      : 0.00 deg
-      Polarization ellipticity  : -0.00 deg
-      Optical power             : 1.00 milliwatt
-    </EllipticalGaussianBeam>
-
-
-    <Figure size 640x480 with 1 Axes>
-
-
-
-
-
-|
+.. GENERATED FROM PYTHON SOURCE LINES 8-28
 
 .. code-block:: Python
 
@@ -81,13 +48,59 @@ inspect its properties, and plot the beam radius evolution.
 
     print(beam)
 
+
+
+
+
+.. rst-class:: sphx-glr-script-out
+
+ .. code-block:: none
+
+
+    <EllipticalGaussianBeam>
+      Wavelength (vacuum)       : 532.00 nanometer
+      Beam waist radius (x)     : 1.69 micrometer
+      Beam waist radius (y)     : 1.69 micrometer
+      Numerical aperture (x)    : 0.1000 dimensionless
+      Numerical aperture (y)    : 0.1000 dimensionless
+      Polarization azimuth      : 0.00 deg
+      Polarization ellipticity  : -0.00 deg
+      Optical power             : 1.00 milliwatt
+    </EllipticalGaussianBeam>
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 29-32
+
+.. code-block:: Python
+
+
     # Plot the beam radius vs axial distance
     beam.plot_beam_radius_vs_axial_distance(1.0 * ureg.millimeter)
 
 
+
+.. image-sg:: /gallery/images/sphx_glr_basic_gaussian_beam_001.png
+   :alt: Elliptical Gaussian beam radius versus axial distance
+   :srcset: /gallery/images/sphx_glr_basic_gaussian_beam_001.png
+   :class: sphx-glr-single-img
+
+
+.. rst-class:: sphx-glr-script-out
+
+ .. code-block:: none
+
+
+    <Figure size 640x480 with 1 Axes>
+
+
+
+
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.139 seconds)
+   **Total running time of the script:** (0 minutes 0.095 seconds)
 
 
 .. _sphx_glr_download_gallery_basic_gaussian_beam.py:

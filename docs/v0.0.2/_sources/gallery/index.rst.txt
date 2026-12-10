@@ -1,0 +1,103 @@
+:orphan:
+
+.. _examples_gallery:
+
+Examples Gallery
+================
+
+Welcome to the OptikTools Examples Gallery
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="This example shows how to construct an initial Gaussian beam, inspect its properties, and plot the beam radius evolution.">
+
+.. only:: html
+
+  .. image:: /gallery/images/thumb/sphx_glr_basic_gaussian_beam_thumb.png
+    :alt:
+
+  :doc:`/gallery/basic_gaussian_beam`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Basic Gaussian Beam</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="This example demonstrates how to apply a sequence of optical components to a beam: polarizer, beam expander, wave plate, cylindrical telescope, and focusing lens.">
+
+.. only:: html
+
+  .. image:: /gallery/images/thumb/sphx_glr_component_sequence_thumb.png
+    :alt:
+
+  :doc:`/gallery/component_sequence`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Optical Component Sequence</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="This example shows how a half-wave plate rotates the polarization direction of a linearly polarized beam.">
+
+.. only:: html
+
+  .. image:: /gallery/images/thumb/sphx_glr_halfwave_plate_thumb.png
+    :alt:
+
+  :doc:`/gallery/halfwave_plate`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Half-Wave Plate Effect</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="This example illustrates linear, circular, and elliptical polarization states and plots their ellipses.">
+
+.. only:: html
+
+  .. image:: /gallery/images/thumb/sphx_glr_polarization_state_thumb.png
+    :alt:
+
+  :doc:`/gallery/polarization_state`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Polarization States</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /gallery/basic_gaussian_beam
+   /gallery/component_sequence
+   /gallery/halfwave_plate
+   /gallery/polarization_state
+
