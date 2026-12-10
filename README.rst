@@ -52,6 +52,8 @@ inspect its properties, and plot the beam radius evolution.
 
    print(beam)
 
+   # %%
+
    # Plot the beam radius vs axial distance
    beam.plot_beam_radius_vs_axial_distance(1.0 * ureg.millimeter)
 
