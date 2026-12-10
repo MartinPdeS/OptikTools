@@ -46,4 +46,6 @@ optical_system = OpticalComponentSequence(components)
 beam_out = optical_system.apply_to_beam(beam)
 
 print(beam_out)
+
+# %%
 beam_out.plot_intensity_profile()
