@@ -1,0 +1,6 @@
+﻿OptikTools.polarization.create\_jones\_vector\_for\_linear\_polarization
+========================================================================
+
+.. currentmodule:: OptikTools.polarization
+
+.. autofunction:: create_jones_vector_for_linear_polarization

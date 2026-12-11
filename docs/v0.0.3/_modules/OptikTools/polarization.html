@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" data-theme="auto">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OptikTools.polarization &#8212; OptikTools 0.0.3 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../_static/default.css?v=265c6c44" />
+    <link rel="stylesheet" type="text/css" href="../../_static/martinpdes_layout.css?v=1eea56c3" />
+    <link rel="stylesheet" type="text/css" href="../../_static/martinpdes_brand.css?v=51269e3d" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../_static/documentation_options.js?v=7cc827d7"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/OptikTools/polarization';</script>
+    <script>
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://raw.githubusercontent.com/MartinPdeS/OptikTools/documentation_page/version_switcher.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.0.3';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner =
+            true;
+        </script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="icon" href="../../_static/thumbnail.png"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="0.0.3" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  
+    
+    <body data-default-mode="auto"
+          data-mpd-layout="docs"
+          >
+  
+
+  
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+    <div class="mpd-masthead d-print-none">
+      <div class="mpd-masthead-inner bd-page-width">
+        <span class="mpd-byline">
+          <span class="mpd-mark" aria-hidden="true"></span>
+          <span>Martin Poinsinet de Sivry-Houle</span>
+        </span>
+        
+          <a class="mpd-projects-link" href="https://github.com/MartinPdeS?tab=repositories">
+            Projects <span aria-hidden="true">↗</span>
+          </a>
+        
+      </div>
+    </div>
+  
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="../../_static/logo-dark.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">OptikTools</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../code.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../gallery/index.html">
+    Examples Gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../references.html">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-2"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-2"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-2"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-2">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/MartinPdeS/OptikTools" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/OptikTools/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-box fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://anaconda.org/MartinPdeS/OptikTools" title="Anaconda" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">Anaconda</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../code.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../gallery/index.html">
+    Examples Gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../references.html">
+    References
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-3"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-3"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-3"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-3">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/MartinPdeS/OptikTools" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://pypi.org/project/OptikTools/" title="PyPI" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-box fa-lg" aria-hidden="true"></i><span class="visually-hidden">PyPI</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://anaconda.org/MartinPdeS/OptikTools" title="Anaconda" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-python fa-lg" aria-hidden="true"></i><span class="visually-hidden">Anaconda</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">OptikTools.polarization</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  
+  
+  <h1>Source code for OptikTools.polarization</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""</span>
+<span class="sd">polarization_state.py</span>
+
+<span class="sd">A self-contained, explicit PolarizationState class to model and visualize polarization.</span>
+<span class="sd">- Uses Jones calculus internally.</span>
+<span class="sd">- Provides constructors from linear angle, ellipse parameters, Jones vector, or Stokes parameters.</span>
+<span class="sd">- Offers conversions to Stokes and ellipse parameters.</span>
+<span class="sd">- Supports rotations, ideal linear polarizer, and general wave plates (including half-wave and quarter-wave plates).</span>
+<span class="sd">- Includes __repr__ and plotting methods (polarization ellipse and Poincaré sphere point).</span>
+
+<span class="sd">Dependencies: numpy, matplotlib</span>
+<span class="sd">"""</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">TypedUnit</span><span class="w"> </span><span class="kn">import</span> <span class="n">ureg</span><span class="p">,</span> <span class="n">Angle</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Tuple</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">OptikTools._plotting</span><span class="w"> </span><span class="kn">import</span> <span class="n">figure_options</span>
+
+
+<div class="viewcode-block" id="create_rotation_matrix_for_jones">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.create_rotation_matrix_for_jones.html#OptikTools.polarization.create_rotation_matrix_for_jones">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="n">rotation_angle</span><span class="p">:</span> <span class="n">Angle</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Standard CCW rotation matrix for Jones vectors.</span>
+<span class="sd">    """</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">rotation_angle</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"radian"</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span><span class="p">)</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">rotation_angle</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"radian"</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span><span class="p">)</span>
+    <span class="c1"># NOTE: +θ rotates a vector counterclockwise.</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([[</span><span class="n">c</span><span class="p">,</span> <span class="o">-</span><span class="n">s</span><span class="p">],</span> <span class="p">[</span><span class="n">s</span><span class="p">,</span> <span class="n">c</span><span class="p">]],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">complex128</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="create_jones_vector_for_linear_polarization">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.create_jones_vector_for_linear_polarization.html#OptikTools.polarization.create_jones_vector_for_linear_polarization">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">create_jones_vector_for_linear_polarization</span><span class="p">(</span><span class="n">linear_azimuth</span><span class="p">:</span> <span class="n">Angle</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Create a normalized Jones vector for linear polarization at a given azimuth.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    linear_azimuth : Angle</span>
+<span class="sd">        Azimuth angle (from x toward y) in radians.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    np.ndarray</span>
+<span class="sd">        Normalized Jones vector [Ex, Ey]^T.</span>
+<span class="sd">    """</span>
+    <span class="n">cosine_value</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">linear_azimuth</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"radian"</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span><span class="p">)</span>
+    <span class="n">sine_value</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">linear_azimuth</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"radian"</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span><span class="p">)</span>
+    <span class="n">jones_vector</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">cosine_value</span><span class="p">,</span> <span class="n">sine_value</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">complex128</span><span class="p">)</span>
+    <span class="n">norm</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">jones_vector</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">jones_vector</span> <span class="o">/</span> <span class="p">(</span><span class="n">norm</span> <span class="k">if</span> <span class="n">norm</span> <span class="o">!=</span> <span class="mi">0</span> <span class="k">else</span> <span class="mf">1.0</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="create_jones_vector_for_ellipse">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.create_jones_vector_for_ellipse.html#OptikTools.polarization.create_jones_vector_for_ellipse">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">create_jones_vector_for_ellipse</span><span class="p">(</span>
+    <span class="n">ellipse_azimuth</span><span class="p">:</span> <span class="n">Angle</span><span class="p">,</span> <span class="n">ellipse_ellipticity</span><span class="p">:</span> <span class="n">Angle</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Create a normalized Jones vector from ellipse azimuth and ellipticity.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    ellipse_azimuth_radians : Angle</span>
+<span class="sd">        Polarization ellipse azimuth (ψ), the major-axis angle relative to x, in radians.</span>
+<span class="sd">    ellipse_ellipticity_radians : Angle</span>
+<span class="sd">        Polarization ellipticity (χ), where tan(χ) = minor/major axis, in radians.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    np.ndarray</span>
+<span class="sd">        Normalized Jones vector.</span>
+<span class="sd">    """</span>
+    <span class="n">cosine_azimuth</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">ellipse_azimuth</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"radian"</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span><span class="p">)</span>
+    <span class="n">sine_azimuth</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">ellipse_azimuth</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"radian"</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span><span class="p">)</span>
+    <span class="n">cosine_ellipticity</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">ellipse_ellipticity</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"radian"</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span><span class="p">)</span>
+    <span class="n">sine_ellipticity</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">ellipse_ellipticity</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"radian"</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span><span class="p">)</span>
+
+    <span class="n">electric_field_x</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">cosine_ellipticity</span> <span class="o">*</span> <span class="n">cosine_azimuth</span> <span class="o">-</span> <span class="mi">1</span><span class="n">j</span> <span class="o">*</span> <span class="n">sine_ellipticity</span> <span class="o">*</span> <span class="n">sine_azimuth</span>
+    <span class="p">)</span>
+    <span class="n">electric_field_y</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">cosine_ellipticity</span> <span class="o">*</span> <span class="n">sine_azimuth</span> <span class="o">+</span> <span class="mi">1</span><span class="n">j</span> <span class="o">*</span> <span class="n">sine_ellipticity</span> <span class="o">*</span> <span class="n">cosine_azimuth</span>
+    <span class="p">)</span>
+    <span class="n">jones_vector</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">electric_field_x</span><span class="p">,</span> <span class="n">electric_field_y</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">complex128</span><span class="p">)</span>
+    <span class="n">norm</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">jones_vector</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">jones_vector</span> <span class="o">/</span> <span class="p">(</span><span class="n">norm</span> <span class="k">if</span> <span class="n">norm</span> <span class="o">!=</span> <span class="mi">0</span> <span class="k">else</span> <span class="mf">1.0</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="compute_stokes_parameters_from_jones">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.compute_stokes_parameters_from_jones.html#OptikTools.polarization.compute_stokes_parameters_from_jones">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">compute_stokes_parameters_from_jones</span><span class="p">(</span>
+    <span class="n">jones_vector</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Compute Stokes parameters from a Jones vector (up to overall power scale).</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    jones_vector : np.ndarray</span>
+<span class="sd">        Jones vector [Ex, Ey]^T.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    Tuple[float, float, float, float]</span>
+<span class="sd">        Stokes parameters (S0, S1, S2, S3). If the Jones vector is normalized,</span>
+<span class="sd">        S0 = 1.0.</span>
+<span class="sd">    """</span>
+    <span class="n">electric_field_x</span><span class="p">,</span> <span class="n">electric_field_y</span> <span class="o">=</span> <span class="n">jones_vector</span>
+    <span class="n">stokes_0</span> <span class="o">=</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">electric_field_x</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">+</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">electric_field_y</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">real</span>
+    <span class="n">stokes_1</span> <span class="o">=</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">electric_field_x</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">electric_field_y</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">real</span>
+    <span class="n">stokes_2</span> <span class="o">=</span> <span class="p">(</span><span class="mf">2.0</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">real</span><span class="p">(</span><span class="n">electric_field_x</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">conj</span><span class="p">(</span><span class="n">electric_field_y</span><span class="p">)))</span><span class="o">.</span><span class="n">real</span>
+    <span class="n">stokes_3</span> <span class="o">=</span> <span class="p">(</span><span class="o">-</span><span class="mf">2.0</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">imag</span><span class="p">(</span><span class="n">electric_field_x</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">conj</span><span class="p">(</span><span class="n">electric_field_y</span><span class="p">)))</span><span class="o">.</span><span class="n">real</span>
+    <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="n">stokes_0</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">stokes_1</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">stokes_2</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">stokes_3</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="compute_ellipse_parameters_from_jones">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.compute_ellipse_parameters_from_jones.html#OptikTools.polarization.compute_ellipse_parameters_from_jones">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">compute_ellipse_parameters_from_jones</span><span class="p">(</span>
+    <span class="n">jones_vector</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Compute ellipse azimuth and ellipticity from a Jones vector.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    jones_vector : np.ndarray</span>
+<span class="sd">        Jones vector [Ex, Ey]^T.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    Tuple[float, float]</span>
+<span class="sd">        (ellipse_azimuth_radians, ellipse_ellipticity_radians).</span>
+<span class="sd">    """</span>
+    <span class="n">stokes_0</span><span class="p">,</span> <span class="n">stokes_1</span><span class="p">,</span> <span class="n">stokes_2</span><span class="p">,</span> <span class="n">stokes_3</span> <span class="o">=</span> <span class="n">compute_stokes_parameters_from_jones</span><span class="p">(</span>
+        <span class="n">jones_vector</span>
+    <span class="p">)</span>
+    <span class="k">if</span> <span class="n">stokes_0</span> <span class="o">==</span> <span class="mf">0.0</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span>
+    <span class="n">normalized_s1</span> <span class="o">=</span> <span class="n">stokes_1</span> <span class="o">/</span> <span class="n">stokes_0</span>
+    <span class="n">normalized_s2</span> <span class="o">=</span> <span class="n">stokes_2</span> <span class="o">/</span> <span class="n">stokes_0</span>
+    <span class="n">normalized_s3</span> <span class="o">=</span> <span class="n">stokes_3</span> <span class="o">/</span> <span class="n">stokes_0</span>
+    <span class="n">ellipse_azimuth_radians</span> <span class="o">=</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">arctan2</span><span class="p">(</span><span class="n">normalized_s2</span><span class="p">,</span> <span class="n">normalized_s1</span><span class="p">)</span>
+    <span class="n">ellipse_ellipticity_radians</span> <span class="o">=</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">arcsin</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">normalized_s3</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">))</span>
+    <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="n">ellipse_azimuth_radians</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">ellipse_ellipticity_radians</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="PolarizationState">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState">[docs]</a>
+<span class="nd">@dataclass</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">PolarizationState</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    A complete polarization state based on a normalized Jones vector.</span>
+
+<span class="sd">    The class stores a Jones vector and provides:</span>
+<span class="sd">      - Construction from linear angle, ellipse parameters, Stokes parameters, or direct Jones.</span>
+<span class="sd">      - Conversion to Stokes parameters and ellipse parameters.</span>
+<span class="sd">      - Ideal rotations (basis rotations).</span>
+<span class="sd">      - Ideal components: linear polarizer and general wave plate (including half-wave and quarter-wave).</span>
+<span class="sd">      - Text representation and plots (polarization ellipse and Poincaré sphere position).</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    The Jones vector is assumed to be normalized internally (||E|| = 1). Power</span>
+<span class="sd">    should be tracked externally and multiplied by the transmitted fraction when</span>
+<span class="sd">    using a linear polarizer.</span>
+<span class="sd">    """</span>
+
+    <span class="n">jones_vector</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span>
+
+<div class="viewcode-block" id="PolarizationState.copy">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.copy">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">copy</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"PolarizationState"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">PolarizationState</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">jones_vector</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span></div>
+
+
+    <span class="c1"># ---------------------- Constructors ----------------------</span>
+
+<div class="viewcode-block" id="PolarizationState.from_linear_polarization">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.from_linear_polarization">[docs]</a>
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">from_linear_polarization</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">linear_azimuth</span><span class="p">:</span> <span class="n">Angle</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"PolarizationState"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span><span class="n">create_jones_vector_for_linear_polarization</span><span class="p">(</span><span class="n">linear_azimuth</span><span class="p">))</span></div>
+
+
+<div class="viewcode-block" id="PolarizationState.from_ellipse_parameters">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.from_ellipse_parameters">[docs]</a>
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">from_ellipse_parameters</span><span class="p">(</span>
+        <span class="bp">cls</span><span class="p">,</span> <span class="n">ellipse_azimuth</span><span class="p">:</span> <span class="n">Angle</span><span class="p">,</span> <span class="n">ellipse_ellipticity</span><span class="p">:</span> <span class="n">Angle</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"PolarizationState"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span>
+            <span class="n">create_jones_vector_for_ellipse</span><span class="p">(</span><span class="n">ellipse_azimuth</span><span class="p">,</span> <span class="n">ellipse_ellipticity</span><span class="p">)</span>
+        <span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PolarizationState.from_jones_vector">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.from_jones_vector">[docs]</a>
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">from_jones_vector</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">jones_vector</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"PolarizationState"</span><span class="p">:</span>
+        <span class="n">norm</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">jones_vector</span><span class="p">)</span>
+        <span class="n">normalized</span> <span class="o">=</span> <span class="n">jones_vector</span> <span class="o">/</span> <span class="p">(</span><span class="n">norm</span> <span class="k">if</span> <span class="n">norm</span> <span class="o">!=</span> <span class="mi">0</span> <span class="k">else</span> <span class="mf">1.0</span><span class="p">)</span>
+        <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span><span class="n">normalized</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PolarizationState.from_stokes_parameters">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.from_stokes_parameters">[docs]</a>
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">from_stokes_parameters</span><span class="p">(</span>
+        <span class="bp">cls</span><span class="p">,</span> <span class="n">stokes_0</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">stokes_1</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">stokes_2</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">stokes_3</span><span class="p">:</span> <span class="nb">float</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"PolarizationState"</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Construct a Jones-equivalent state from Stokes parameters.</span>
+<span class="sd">        Note: For fully polarized light, S0^2 = S1^2 + S2^2 + S3^2.</span>
+<span class="sd">              This method picks a consistent Jones vector up to a global phase.</span>
+<span class="sd">        """</span>
+        <span class="k">if</span> <span class="n">stokes_0</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="c1"># default to horizontal if degenerate</span>
+            <span class="k">return</span> <span class="bp">cls</span><span class="o">.</span><span class="n">from_linear_polarization</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span>
+
+        <span class="n">normalized_s1</span> <span class="o">=</span> <span class="n">stokes_1</span> <span class="o">/</span> <span class="n">stokes_0</span>
+        <span class="n">normalized_s2</span> <span class="o">=</span> <span class="n">stokes_2</span> <span class="o">/</span> <span class="n">stokes_0</span>
+        <span class="n">normalized_s3</span> <span class="o">=</span> <span class="n">stokes_3</span> <span class="o">/</span> <span class="n">stokes_0</span>
+
+        <span class="c1"># Recover ellipse parameters and map to Jones</span>
+        <span class="n">ellipse_azimuth_radians</span> <span class="o">=</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">arctan2</span><span class="p">(</span><span class="n">normalized_s2</span><span class="p">,</span> <span class="n">normalized_s1</span><span class="p">)</span>
+        <span class="n">ellipse_ellipticity_radians</span> <span class="o">=</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">arcsin</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">normalized_s3</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">))</span>
+        <span class="k">return</span> <span class="bp">cls</span><span class="o">.</span><span class="n">from_ellipse_parameters</span><span class="p">(</span>
+            <span class="n">ellipse_azimuth_radians</span><span class="p">,</span> <span class="n">ellipse_ellipticity_radians</span>
+        <span class="p">)</span></div>
+
+
+    <span class="c1"># ---------------------- Conversions ----------------------</span>
+
+<div class="viewcode-block" id="PolarizationState.to_stokes_parameters">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.to_stokes_parameters">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">to_stokes_parameters</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+        <span class="k">return</span> <span class="n">compute_stokes_parameters_from_jones</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">jones_vector</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PolarizationState.to_polarization_ellipse_parameters">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.to_polarization_ellipse_parameters">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">to_polarization_ellipse_parameters</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+        <span class="k">return</span> <span class="n">compute_ellipse_parameters_from_jones</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">jones_vector</span><span class="p">)</span></div>
+
+
+    <span class="c1"># ---------------------- Operations ----------------------</span>
+
+<div class="viewcode-block" id="PolarizationState.change_basis">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.change_basis">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">change_basis</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">rotation_angle</span><span class="p">:</span> <span class="n">Angle</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"PolarizationState"</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Re-express the same physical polarization in a coordinate frame</span>
+<span class="sd">        rotated by +rotation_angle_radians. This is a *basis relabeling*.</span>
+<span class="sd">        Jones components transform with the inverse rotation: E' = R(-θ) E.</span>
+<span class="sd">        Stokes parameters are invariant under this operation.</span>
+<span class="sd">        """</span>
+        <span class="n">rotation_to_new_basis</span> <span class="o">=</span> <span class="n">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="o">-</span><span class="n">rotation_angle</span><span class="p">)</span>
+        <span class="n">new_jones</span> <span class="o">=</span> <span class="n">rotation_to_new_basis</span> <span class="o">@</span> <span class="bp">self</span><span class="o">.</span><span class="n">jones_vector</span>
+        <span class="n">new_jones</span> <span class="o">/=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">new_jones</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">PolarizationState</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">jones_vector</span><span class="o">.</span><span class="n">copy</span><span class="p">())</span></div>
+
+
+<div class="viewcode-block" id="PolarizationState.rotate_physical_state">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.rotate_physical_state">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">rotate_physical_state</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">rotation_angle</span><span class="p">:</span> <span class="n">Angle</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"PolarizationState"</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Physically rotate the polarization by +rotation_angle_radians</span>
+<span class="sd">        (e.g., what a rotator would do). Jones transforms as E' = R(+θ) E.</span>
+<span class="sd">        Stokes parameters rotate on the Poincaré sphere; for linear states,</span>
+<span class="sd">        S1' = cos(2θ), S2' = sin(2θ), S3' = S3.</span>
+<span class="sd">        """</span>
+        <span class="n">rotation_matrix</span> <span class="o">=</span> <span class="n">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="n">rotation_angle</span><span class="p">)</span>
+        <span class="n">new_jones</span> <span class="o">=</span> <span class="n">rotation_matrix</span> <span class="o">@</span> <span class="bp">self</span><span class="o">.</span><span class="n">jones_vector</span>
+        <span class="n">new_jones</span> <span class="o">/=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">new_jones</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">PolarizationState</span><span class="p">(</span><span class="n">new_jones</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PolarizationState.rotate_basis">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.rotate_basis">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">rotate_basis</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">rotation_angle</span><span class="p">:</span> <span class="n">Angle</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"PolarizationState"</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Rotate the polarization basis by the given angle (e.g., to re-express</span>
+<span class="sd">        the Jones vector in a different lab frame). This does not change the</span>
+<span class="sd">        physical state, only its representation.</span>
+<span class="sd">        """</span>
+        <span class="n">rotation_matrix</span> <span class="o">=</span> <span class="n">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="n">rotation_angle</span><span class="p">)</span>
+        <span class="n">new_jones</span> <span class="o">=</span> <span class="n">rotation_matrix</span> <span class="o">@</span> <span class="bp">self</span><span class="o">.</span><span class="n">jones_vector</span>
+        <span class="c1"># keep normalized</span>
+        <span class="n">new_jones</span> <span class="o">/=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">new_jones</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">PolarizationState</span><span class="p">(</span><span class="n">new_jones</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PolarizationState.apply_linear_polarizer">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.apply_linear_polarizer">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply_linear_polarizer</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span> <span class="n">transmission_axis_angle</span><span class="p">:</span> <span class="n">Angle</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="s2">"PolarizationState"</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Apply an ideal linear polarizer with a given transmission axis.</span>
+
+<span class="sd">        Returns a new PolarizationState and the transmitted power fraction</span>
+<span class="sd">        (to be multiplied externally by the optical power).</span>
+<span class="sd">        """</span>
+        <span class="n">rotation_to_local</span> <span class="o">=</span> <span class="n">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="o">-</span><span class="n">transmission_axis_angle</span><span class="p">)</span>
+        <span class="n">local_jones</span> <span class="o">=</span> <span class="n">rotation_to_local</span> <span class="o">@</span> <span class="bp">self</span><span class="o">.</span><span class="n">jones_vector</span>
+
+        <span class="c1"># Projection onto the transmission axis (local x)</span>
+        <span class="n">transmitted_local</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">local_jones</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="mf">0.0</span> <span class="o">+</span> <span class="mf">0.0</span><span class="n">j</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">complex128</span><span class="p">)</span>
+        <span class="n">transmitted_power_fraction</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span>
+            <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">local_jones</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="o">**</span> <span class="mi">2</span>
+        <span class="p">)</span>  <span class="c1"># since ||jones||=1</span>
+
+        <span class="n">rotation_to_global</span> <span class="o">=</span> <span class="n">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="n">transmission_axis_angle</span><span class="p">)</span>
+        <span class="n">transmitted_global</span> <span class="o">=</span> <span class="n">rotation_to_global</span> <span class="o">@</span> <span class="n">transmitted_local</span>
+        <span class="n">norm</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">transmitted_global</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">norm</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">transmitted_global</span> <span class="o">=</span> <span class="n">create_jones_vector_for_linear_polarization</span><span class="p">(</span>
+                <span class="n">transmission_axis_angle</span>
+            <span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">transmitted_global</span> <span class="o">=</span> <span class="n">transmitted_global</span> <span class="o">/</span> <span class="n">norm</span>
+
+        <span class="k">return</span> <span class="n">PolarizationState</span><span class="p">(</span><span class="n">transmitted_global</span><span class="p">),</span> <span class="n">transmitted_power_fraction</span></div>
+
+
+<div class="viewcode-block" id="PolarizationState.apply_general_wave_plate">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.apply_general_wave_plate">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply_general_wave_plate</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span> <span class="n">retardance</span><span class="p">:</span> <span class="n">Angle</span><span class="p">,</span> <span class="n">fast_axis_angle</span><span class="p">:</span> <span class="n">Angle</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"PolarizationState"</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Apply an ideal general wave plate to the polarization state.</span>
+
+<span class="sd">        Parameters</span>
+<span class="sd">        ----------</span>
+<span class="sd">        retardance : Angle</span>
+<span class="sd">            Phase retardance Δ (π for half-wave, π/2 for quarter-wave).</span>
+<span class="sd">        fast_axis_angle : Angle</span>
+<span class="sd">            Orientation of the fast axis relative to x.</span>
+
+<span class="sd">        Returns</span>
+<span class="sd">        -------</span>
+<span class="sd">        PolarizationState</span>
+<span class="sd">            New polarization after the retarder.</span>
+<span class="sd">        """</span>
+        <span class="n">rotation_minus</span> <span class="o">=</span> <span class="n">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="o">-</span><span class="n">fast_axis_angle</span><span class="p">)</span>
+        <span class="n">rotation_plus</span> <span class="o">=</span> <span class="n">create_rotation_matrix_for_jones</span><span class="p">(</span><span class="n">fast_axis_angle</span><span class="p">)</span>
+        <span class="n">jones_retarder</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span>
+            <span class="p">[</span>
+                <span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="n">j</span> <span class="o">*</span> <span class="n">retardance</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"radian"</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">),</span> <span class="mf">0.0</span><span class="p">],</span>
+                <span class="p">[</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">+</span><span class="mi">1</span><span class="n">j</span> <span class="o">*</span> <span class="n">retardance</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="s2">"radian"</span><span class="p">)</span><span class="o">.</span><span class="n">magnitude</span> <span class="o">/</span> <span class="mf">2.0</span><span class="p">)],</span>
+            <span class="p">],</span>
+            <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">complex128</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="n">output_jones</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="n">rotation_plus</span> <span class="o">@</span> <span class="n">jones_retarder</span> <span class="o">@</span> <span class="n">rotation_minus</span> <span class="o">@</span> <span class="bp">self</span><span class="o">.</span><span class="n">jones_vector</span>
+        <span class="p">)</span>
+        <span class="n">output_jones</span> <span class="o">/=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">output_jones</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">PolarizationState</span><span class="p">(</span><span class="n">output_jones</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PolarizationState.apply_half_wave_plate">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.apply_half_wave_plate">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply_half_wave_plate</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fast_axis_angle</span><span class="p">:</span> <span class="n">Angle</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"PolarizationState"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">apply_general_wave_plate</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">radian</span><span class="p">,</span> <span class="n">fast_axis_angle</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="PolarizationState.apply_quarter_wave_plate">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.apply_quarter_wave_plate">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">apply_quarter_wave_plate</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fast_axis_angle</span><span class="p">:</span> <span class="n">Angle</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"PolarizationState"</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">apply_general_wave_plate</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">/</span> <span class="mf">2.0</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">radian</span><span class="p">,</span> <span class="n">fast_axis_angle</span><span class="p">)</span></div>
+
+
+    <span class="c1"># ---------------------- Representation ----------------------</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="n">ellipse_azimuth_radians</span><span class="p">,</span> <span class="n">ellipse_ellipticity_radians</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">to_polarization_ellipse_parameters</span><span class="p">()</span>
+        <span class="p">)</span>
+        <span class="n">degrees_azimuth</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">degrees</span><span class="p">(</span><span class="n">ellipse_azimuth_radians</span><span class="p">))</span>
+        <span class="n">degrees_ellipticity</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">degrees</span><span class="p">(</span><span class="n">ellipse_ellipticity_radians</span><span class="p">))</span>
+        <span class="n">stokes_0</span><span class="p">,</span> <span class="n">stokes_1</span><span class="p">,</span> <span class="n">stokes_2</span><span class="p">,</span> <span class="n">stokes_3</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">to_stokes_parameters</span><span class="p">()</span>
+        <span class="k">return</span> <span class="p">(</span>
+            <span class="sa">f</span><span class="s2">"&lt;PolarizationState "</span>
+            <span class="sa">f</span><span class="s2">"Jones=[</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">jones_vector</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">jones_vector</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">], "</span>
+            <span class="sa">f</span><span class="s2">"Ellipse(azimuth_deg=</span><span class="si">{</span><span class="n">degrees_azimuth</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">, ellipticity_deg=</span><span class="si">{</span><span class="n">degrees_ellipticity</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">), "</span>
+            <span class="sa">f</span><span class="s2">"Stokes(S0=</span><span class="si">{</span><span class="n">stokes_0</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">, S1=</span><span class="si">{</span><span class="n">stokes_1</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">, S2=</span><span class="si">{</span><span class="n">stokes_2</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">, S3=</span><span class="si">{</span><span class="n">stokes_3</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">)&gt;"</span>
+        <span class="p">)</span>
+
+    <span class="c1"># ---------------------- Plots ----------------------</span>
+<div class="viewcode-block" id="PolarizationState.plot_polarization_ellipse">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.plot_polarization_ellipse">[docs]</a>
+    <span class="nd">@figure_options</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">plot_polarization_ellipse</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ellipse_scale</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Plot the polarization ellipse in the transverse plane (arbitrary units).</span>
+<span class="sd">        """</span>
+        <span class="n">ellipse_azimuth_radians</span><span class="p">,</span> <span class="n">ellipse_ellipticity_radians</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">to_polarization_ellipse_parameters</span><span class="p">()</span>
+        <span class="p">)</span>
+
+        <span class="c1"># Major and minor axes (up to an arbitrary global scale)</span>
+        <span class="n">major_axis</span> <span class="o">=</span> <span class="n">ellipse_scale</span>
+        <span class="n">minor_axis</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="n">ellipse_scale</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">tan</span><span class="p">(</span><span class="n">ellipse_ellipticity_radians</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">ellipse_ellipticity_radians</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">0</span>
+            <span class="k">else</span> <span class="n">ellipse_scale</span>
+        <span class="p">)</span>
+
+        <span class="n">parametric_angle</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">2.0</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="mi">600</span><span class="p">)</span>
+        <span class="n">coordinate_x</span> <span class="o">=</span> <span class="n">major_axis</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">parametric_angle</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span>
+            <span class="n">ellipse_azimuth_radians</span>
+        <span class="p">)</span> <span class="o">-</span> <span class="n">minor_axis</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">parametric_angle</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">ellipse_azimuth_radians</span><span class="p">)</span>
+        <span class="n">coordinate_y</span> <span class="o">=</span> <span class="n">major_axis</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">parametric_angle</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span>
+            <span class="n">ellipse_azimuth_radians</span>
+        <span class="p">)</span> <span class="o">+</span> <span class="n">minor_axis</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">parametric_angle</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">ellipse_azimuth_radians</span><span class="p">)</span>
+
+        <span class="n">figure</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">coordinate_x</span><span class="p">,</span> <span class="n">coordinate_y</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"polarization ellipse"</span><span class="p">)</span>
+
+        <span class="n">ax</span><span class="o">.</span><span class="n">set</span><span class="p">(</span>
+            <span class="n">xlabel</span><span class="o">=</span><span class="s2">"electric field Ex (arbitrary units)"</span><span class="p">,</span>
+            <span class="n">ylabel</span><span class="o">=</span><span class="s2">"electric field Ey (arbitrary units)"</span><span class="p">,</span>
+            <span class="n">title</span><span class="o">=</span><span class="s2">"Polarization ellipse"</span><span class="p">,</span>
+            <span class="n">xlim</span><span class="o">=</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+            <span class="n">ylim</span><span class="o">=</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+        <span class="p">)</span>
+        <span class="n">plt</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">)</span>
+        <span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">set_aspect</span><span class="p">(</span><span class="s2">"equal"</span><span class="p">,</span> <span class="n">adjustable</span><span class="o">=</span><span class="s2">"box"</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">figure</span></div>
+
+
+<div class="viewcode-block" id="PolarizationState.plot">
+<a class="viewcode-back" href="../../generated/OptikTools.polarization.PolarizationState.html#OptikTools.polarization.PolarizationState.plot">[docs]</a>
+    <span class="nd">@figure_options</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">plot</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Plot the normalized Stokes vector (S1/S0, S2/S0, S3/S0) as a point on the Poincaré sphere.</span>
+<span class="sd">        """</span>
+        <span class="n">stokes_0</span><span class="p">,</span> <span class="n">stokes_1</span><span class="p">,</span> <span class="n">stokes_2</span><span class="p">,</span> <span class="n">stokes_3</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">to_stokes_parameters</span><span class="p">()</span>
+        <span class="k">if</span> <span class="n">stokes_0</span> <span class="o">==</span> <span class="mf">0.0</span><span class="p">:</span>
+            <span class="n">stokes_0</span> <span class="o">=</span> <span class="mf">1.0</span>
+        <span class="n">s1</span> <span class="o">=</span> <span class="n">stokes_1</span> <span class="o">/</span> <span class="n">stokes_0</span>
+        <span class="n">s2</span> <span class="o">=</span> <span class="n">stokes_2</span> <span class="o">/</span> <span class="n">stokes_0</span>
+        <span class="n">s3</span> <span class="o">=</span> <span class="n">stokes_3</span> <span class="o">/</span> <span class="n">stokes_0</span>
+
+        <span class="c1"># Sphere wireframe for context (coarse)</span>
+        <span class="n">theta</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="mi">32</span><span class="p">)</span>  <span class="c1"># polar</span>
+        <span class="n">phi</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">2.0</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="mi">64</span><span class="p">)</span>  <span class="c1"># azimuth</span>
+        <span class="n">theta_grid</span><span class="p">,</span> <span class="n">phi_grid</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">meshgrid</span><span class="p">(</span><span class="n">theta</span><span class="p">,</span> <span class="n">phi</span><span class="p">)</span>
+        <span class="n">x_grid</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">theta_grid</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">phi_grid</span><span class="p">)</span>
+        <span class="n">y_grid</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">theta_grid</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">phi_grid</span><span class="p">)</span>
+        <span class="n">z_grid</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">theta_grid</span><span class="p">)</span>
+
+        <span class="n">figure</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">()</span>
+        <span class="n">ax</span> <span class="o">=</span> <span class="n">figure</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="mi">111</span><span class="p">,</span> <span class="n">projection</span><span class="o">=</span><span class="s2">"3d"</span><span class="p">)</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">plot_wireframe</span><span class="p">(</span><span class="n">x_grid</span><span class="p">,</span> <span class="n">y_grid</span><span class="p">,</span> <span class="n">z_grid</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.3</span><span class="p">)</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">scatter</span><span class="p">([</span><span class="n">s1</span><span class="p">],</span> <span class="p">[</span><span class="n">s2</span><span class="p">],</span> <span class="p">[</span><span class="n">s3</span><span class="p">],</span> <span class="n">s</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span> <span class="n">depthshade</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"Stokes vector"</span><span class="p">)</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">set</span><span class="p">(</span>
+            <span class="n">xlabel</span><span class="o">=</span><span class="s2">"S1 / S0"</span><span class="p">,</span>
+            <span class="n">ylabel</span><span class="o">=</span><span class="s2">"S2 / S0"</span><span class="p">,</span>
+            <span class="n">zlabel</span><span class="o">=</span><span class="s2">"S3 / S0"</span><span class="p">,</span>
+            <span class="n">title</span><span class="o">=</span><span class="s2">"Poincaré sphere position"</span><span class="p">,</span>
+        <span class="p">)</span>
+
+        <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+        <span class="c1"># Keep axes equal-ish</span>
+        <span class="n">lim</span> <span class="o">=</span> <span class="mf">1.1</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">([</span><span class="o">-</span><span class="n">lim</span><span class="p">,</span> <span class="n">lim</span><span class="p">])</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">([</span><span class="o">-</span><span class="n">lim</span><span class="p">,</span> <span class="n">lim</span><span class="p">])</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">set_zlim</span><span class="p">([</span><span class="o">-</span><span class="n">lim</span><span class="p">,</span> <span class="n">lim</span><span class="p">])</span>
+        <span class="k">return</span> <span class="n">figure</span></div>
+</div>
+
+</pre></div>
+
+
+                </article>
+              
+              
+              
+              
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+  
+    <div class="footer-items__center">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright Martin Poinsinet de Sivry-Houle.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+</div>
+
+  </footer>
+  </body>
+</html>

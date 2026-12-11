@@ -1,0 +1,30 @@
+﻿OptikTools.components.QuarterWavePlate
+======================================
+
+.. currentmodule:: OptikTools.components
+
+.. autoclass:: QuarterWavePlate
+
+   
+   .. automethod:: __init__
+
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+   
+      ~QuarterWavePlate.__init__
+      ~QuarterWavePlate.apply_to_beam
+   
+   
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~QuarterWavePlate.retardance
+      ~QuarterWavePlate.fast_axis_angle
+   
+   

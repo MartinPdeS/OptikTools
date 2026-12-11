@@ -1,0 +1,44 @@
+﻿OptikTools.polarization.PolarizationState
+=========================================
+
+.. currentmodule:: OptikTools.polarization
+
+.. autoclass:: PolarizationState
+
+   
+   .. automethod:: __init__
+
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+   
+      ~PolarizationState.__init__
+      ~PolarizationState.apply_general_wave_plate
+      ~PolarizationState.apply_half_wave_plate
+      ~PolarizationState.apply_linear_polarizer
+      ~PolarizationState.apply_quarter_wave_plate
+      ~PolarizationState.change_basis
+      ~PolarizationState.copy
+      ~PolarizationState.from_ellipse_parameters
+      ~PolarizationState.from_jones_vector
+      ~PolarizationState.from_linear_polarization
+      ~PolarizationState.from_stokes_parameters
+      ~PolarizationState.plot
+      ~PolarizationState.plot_polarization_ellipse
+      ~PolarizationState.rotate_basis
+      ~PolarizationState.rotate_physical_state
+      ~PolarizationState.to_polarization_ellipse_parameters
+      ~PolarizationState.to_stokes_parameters
+   
+   
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~PolarizationState.jones_vector
+   
+   

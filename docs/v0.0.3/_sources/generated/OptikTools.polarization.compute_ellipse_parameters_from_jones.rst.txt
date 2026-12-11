@@ -1,0 +1,6 @@
+﻿OptikTools.polarization.compute\_ellipse\_parameters\_from\_jones
+=================================================================
+
+.. currentmodule:: OptikTools.polarization
+
+.. autofunction:: compute_ellipse_parameters_from_jones
