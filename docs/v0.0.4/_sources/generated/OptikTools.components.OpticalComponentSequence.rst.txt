@@ -1,0 +1,23 @@
+﻿OptikTools.components.OpticalComponentSequence
+==============================================
+
+.. currentmodule:: OptikTools.components
+
+.. autoclass:: OpticalComponentSequence
+
+   
+   .. automethod:: __init__
+
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+   
+      ~OpticalComponentSequence.__init__
+      ~OpticalComponentSequence.apply_to_beam
+   
+   
+
+   
+   
+   

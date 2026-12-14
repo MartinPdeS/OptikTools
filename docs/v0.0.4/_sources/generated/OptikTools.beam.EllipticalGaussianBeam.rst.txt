@@ -1,0 +1,43 @@
+﻿OptikTools.beam.EllipticalGaussianBeam
+======================================
+
+.. currentmodule:: OptikTools.beam
+
+.. autoclass:: EllipticalGaussianBeam
+
+   
+   .. automethod:: __init__
+
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+   
+      ~EllipticalGaussianBeam.__init__
+      ~EllipticalGaussianBeam.compute_numerical_aperture_x
+      ~EllipticalGaussianBeam.compute_numerical_aperture_y
+      ~EllipticalGaussianBeam.compute_polarization_ellipse_parameters
+      ~EllipticalGaussianBeam.compute_rayleigh_range_x
+      ~EllipticalGaussianBeam.compute_rayleigh_range_y
+      ~EllipticalGaussianBeam.compute_stokes_parameters
+      ~EllipticalGaussianBeam.from_numerical_apertures
+      ~EllipticalGaussianBeam.from_waists
+      ~EllipticalGaussianBeam.plot_beam_radius_vs_axial_distance
+      ~EllipticalGaussianBeam.plot_intensity_profile
+      ~EllipticalGaussianBeam.plot_polarization_ellipse
+   
+   
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~EllipticalGaussianBeam.optical_power
+      ~EllipticalGaussianBeam.vacuum_wavelength
+      ~EllipticalGaussianBeam.beam_waist_radius_x
+      ~EllipticalGaussianBeam.beam_waist_radius_y
+      ~EllipticalGaussianBeam.polarization_state
+   
+   
