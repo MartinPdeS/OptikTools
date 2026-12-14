@@ -4,13 +4,13 @@ OptikTools
 **Date**: |today|, **Version**: |version|
 
 
-.. image:: ../images/logo.png
+.. image:: ../images/logo-light.svg
    :alt: OptikTools logo
    :width: 520px
    :align: center
    :class: only-light
 
-.. image:: ../images/logo-dark.png
+.. image:: ../images/logo-dark.svg
    :alt: OptikTools logo
    :width: 520px
    :align: center
